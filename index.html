@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>サンユー綜合警備保障 ホームページ試作</title>
+<meta name="claude:search" content="埼玉県久喜市の警備会社のホームページ試作です。トップ・会社案内・業務案内・採用・よくある質問・お問い合わせの6ページを上のメニューで切り替えて見られます。現場の動画と写真が主役で、白地に墨色の文字と誘導灯の赤を使った見た目です。動画と写真はイメージです。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--ink:light-dark(#121a24,#eef1f5);--bg:light-dark(#ffffff,#0e141c);--soft:light-dark(#f2f3f5,#161e29);--line:light-dark(#dde1e6,#26313f);--sub:light-dark(#566170,#a3adbb);--red:#e2412b;--night:#0d151f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Noto Sans JP","Noto Sans CJK JP",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Zen Kaku Gothic New","Noto Sans CJK JP",sans-serif;font-weight:900;line-height:1.2;margin:0;letter-spacing:.01em;word-break:auto-phrase;text-wrap:balance}
+img,video{display:block;max-width:100%}.w{display:inline-block}a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+.chk{display:inline-block;font:500 12px/1.3 "Noto Sans JP",sans-serif;background:#fff3c4;color:#6b4e00;border:1px dashed #c99a00;padding:3px 7px;border-radius:3px;vertical-align:middle}
+.ai{position:absolute;z-index:4;font-size:11px;color:#fff;background:rgba(0,0,0,.45);padding:3px 8px;border-radius:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+<meta name="description" content="埼玉県久喜市（久喜駅徒歩4分）の交通誘導警備会社。はじめての方へ、警備員の仕事・応募条件（18歳以上・新任教育・日本語の目安）・資格・久喜の暮らしをご紹介します。">
+</head>
+<body>
+
+<style>
+.proto{background:#111;color:#ffd9d2;font-size:12px;text-align:center;padding:6px 12px}
+header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:18px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.logo b{font:900 19px/1 "Zen Kaku Gothic New",sans-serif;letter-spacing:.04em}.logo small{display:block;font-size:11px;color:var(--sub);margin-top:4px}
+nav.g{display:flex;gap:2px}nav.g a{text-decoration:none;font-size:14px;font-weight:500;padding:10px 12px;border-radius:4px;position:relative}
+nav.g a::after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s}
+nav.g a:hover::after,nav.g a.on::after{transform:scaleX(1)}
+.hcta{display:flex;gap:8px;align-items:center}
+.tel{font:700 18px/1 "Zen Kaku Gothic New",sans-serif;text-decoration:none;white-space:nowrap}.tel small{display:block;font:500 10px/1.4 "Noto Sans JP";color:var(--sub)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(226,65,43,.25)}
+.btn i{width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,.25);display:grid;place-items:center;font-style:normal;transition:transform .3s}.btn:hover i{transform:translateX(4px)}
+.br{background:var(--red);color:#fff}.bw{background:#fff;color:#121a24}.bo{border:1.5px solid currentColor;background:transparent}
+.menu{display:none;width:48px;height:48px;border:0;background:none;cursor:pointer;flex-direction:column;justify-content:center;gap:6px;padding:12px}
+.menu span{height:2px;background:var(--ink);transition:transform .3s,opacity .3s}
+.drawer{position:fixed;inset:0;z-index:40;background:var(--night);color:#fff;padding:90px 28px 40px;transform:translateY(-100%);transition:transform .5s cubic-bezier(.7,0,.2,1);display:flex;flex-direction:column;gap:6px}
+.drawer.on{transform:none}.drawer a{color:#fff;text-decoration:none;font:900 28px/1.8 "Zen Kaku Gothic New",sans-serif;border-bottom:1px solid #ffffff22}
+.drawer .x{position:absolute;top:18px;right:18px;width:48px;height:48px;border:0;background:none;color:#fff;font-size:30px;cursor:pointer}
+@media(max-width:980px){nav.g,.hcta .tel{display:none}.menu{display:flex}}
+@media(max-width:560px){.hcta .btn{display:none}.logo small{display:none}}
+.dock{display:none}
+@media(max-width:760px){.dock{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--night);padding:8px 8px calc(8px + env(safe-area-inset-bottom))}
+.dock a{color:#fff;text-decoration:none;text-align:center;font-size:12px;font-weight:700;padding:8px 4px;border-radius:6px}.dock a b{display:block;font-size:18px;line-height:1.2}.dock a.r{background:var(--red)}body{padding-bottom:70px}}
+</style>
+<div class="proto"><span class="pl">ご提案用の試作（未公開）｜動画・写真はAIで作ったイメージです。公開前に実際の現場の映像・写真に差し替えます。フォームは送信されません。</span><span class="ps">試作（未公開）・映像はAIのイメージです</span></div>
+<header><div class="wrap">
+<a class="logo" href="#top"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#121a24"/><path d="M8 28 L20 9 L32 28" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/><path d="M13 22h14" stroke="#e2412b" stroke-width="3.2" stroke-linecap="round"/></svg><span><b>サンユー綜合警備保障</b><small>交通誘導警備・雑踏警備｜埼玉県久喜市</small></span></a>
+<nav class="g" id="gnav"><a href="#top">トップ</a><a href="#company">会社案内</a><a href="#work">業務案内</a><a href="#guide">はじめての方へ</a><a href="#recruit">採用情報</a><a href="#faq">よくある質問</a><a href="#contact">お問い合わせ</a></nav>
+<div class="hcta"><a class="tel" href="tel:0480243637">0480-24-3637<small>お電話でのご依頼・ご応募</small></a><a class="btn br" href="#contact">ご依頼・ご相談</a></div>
+<div class="lsel"><button class="lbtn" id="lbtn" type="button" aria-haspopup="true" aria-expanded="false" title="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span id="lcur">Language</span></button><div class="lmenu" id="lmenu" hidden><button type="button" data-l="ja" lang="ja">日本語</button><button type="button" data-l="en" lang="en">English</button><button type="button" data-l="ur" lang="ur">اردو</button><button type="button" data-l="tl" lang="tl">Tagalog</button><button type="button" data-l="pt" lang="pt">Português</button><button type="button" data-l="vi" lang="vi">Tiếng Việt</button></div></div><button class="menu" id="menu" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+</div></header>
+<div class="drawer" id="drawer"><button class="x" id="dx" aria-label="閉じる">×</button><a href="#top">トップ</a><a href="#company">会社案内</a><a href="#work">業務案内</a><a href="#guide">はじめての方へ</a><a href="#recruit">採用情報</a><a href="#faq">よくある質問</a><a href="#contact">お問い合わせ</a><p style="margin-top:20px">お電話 0480-24-3637</p><div class="dlang"><span>Language</span><button type="button" data-l="ja" lang="ja">日本語</button><button type="button" data-l="en" lang="en">English</button><button type="button" data-l="ur" lang="ur">اردو</button><button type="button" data-l="tl" lang="tl">Tagalog</button><button type="button" data-l="pt" lang="pt">Português</button><button type="button" data-l="vi" lang="vi">Tiếng Việt</button></div></div>
+<div class="dock"><a href="tel:0480243637"><b>☎</b>電話する</a><a href="#contact"><b>依頼</b>警備のご依頼</a><a class="r" href="#recruit"><b>応募</b>働きたい方</a></div>
+
+<style>
+.page{display:none;animation:pg .7s ease both}.page.on{display:block}@keyframes pg{from{opacity:0}to{opacity:1}}
+.label{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:var(--red);margin-bottom:16px}
+.label::before{content:"";width:28px;height:3px;background:repeating-linear-gradient(90deg,var(--red) 0 8px,transparent 8px 12px)}
+.sec{padding:110px 0}.soft{background:var(--soft)}
+.h2{font-size:clamp(30px,4.6vw,52px)}.lead{font-size:17px;color:var(--sub);max-width:40em;margin:20px 0 0}
+.road{height:10px;background:repeating-linear-gradient(90deg,var(--ink) 0 48px,transparent 48px 76px);opacity:.12;animation:roll 3s linear infinite}
+@keyframes roll{to{background-position:76px 0}}
+.vid{position:relative;overflow:hidden;background:#000}.vid video,.vid img{width:100%;height:100%;object-fit:cover}
+.ph{position:relative;overflow:hidden;border-radius:14px}.ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.ph:hover img{transform:scale(1.05)}
+.ph .ai,.vid .ai{left:12px;bottom:12px}
+</style>
+
+<main class="page" id="p-top">
+<style>
+.hero{position:relative;height:min(100svh,900px);min-height:620px;color:#fff;display:flex;align-items:flex-end}
+.hero .vid{position:absolute;inset:0}
+.hero .vid::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,12,18,.15) 0%,rgba(8,12,18,.25) 45%,rgba(8,12,18,.82) 100%)}
+.hero .in{position:relative;z-index:2;padding-bottom:80px;width:100%}
+.hero h1{font-size:clamp(34px,6.6vw,86px);line-height:1.15}.hero h1 .w{white-space:nowrap}
+.hero h1 .c{display:inline-block;opacity:0;transform:translateY(.5em);filter:blur(8px);animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes up{to{opacity:1;transform:none;filter:none}}
+.hero h1 em{font-style:normal;color:#ff7a63}
+.hero p{font-size:18px;max-width:30em;color:#e9eef5;margin:22px 0 30px}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.hero .ai{right:22px;left:auto;bottom:22px}.pz{position:absolute;z-index:4;left:22px;bottom:22px;width:44px;height:44px;border-radius:50%;border:1px solid #ffffff88;background:rgba(0,0,0,.35);color:#fff;cursor:pointer;font-size:13px}
+.scroll{position:absolute;right:28px;bottom:80px;z-index:2;writing-mode:vertical-rl;font-size:12px;letter-spacing:.2em;color:#fff;display:flex;align-items:center;gap:10px}
+.scroll::after{content:"";width:1px;height:70px;background:linear-gradient(#fff,transparent);animation:drop 2s infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media(max-width:760px){.scroll{display:none}.hero{min-height:560px}.hero .in{padding-bottom:56px}}
+.st{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:64px;align-items:center}
+.st .ph{aspect-ratio:16/11}
+.st p.big{font:700 clamp(22px,2.6vw,30px)/1.7 "Zen Kaku Gothic New",sans-serif;margin:0}
+@media(max-width:860px){.st{grid-template-columns:1fr;gap:32px}}
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.door{position:relative;display:block;aspect-ratio:4/3;border-radius:18px;overflow:hidden;color:#fff;text-decoration:none}
+.door img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.door:hover img{transform:scale(1.06)}
+.door::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(8,12,18,.85))}
+.door div{position:absolute;left:28px;right:28px;bottom:26px;z-index:2}
+.door small{font-size:13px;font-weight:700;color:#ffb3a6}.door h3{font-size:clamp(24px,3vw,36px);margin:6px 0 10px}.door p{margin:0;font-size:14px;color:#dfe6ef}
+.door .go{position:absolute;right:26px;top:26px;z-index:2;width:54px;height:54px;border-radius:50%;background:var(--red);display:grid;place-items:center;font-size:22px;transition:transform .4s}
+.door:hover .go{transform:rotate(-45deg)}
+@media(max-width:760px){.doors{grid-template-columns:1fr}.door{aspect-ratio:5/4}}
+.reel{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:auto auto;gap:14px}
+.reel .vid{border-radius:14px;aspect-ratio:16/10}.reel .vid:first-child{grid-row:span 2;aspect-ratio:auto}
+.reel figcaption{position:absolute;left:14px;top:12px;z-index:3;color:#fff;font-weight:700;font-size:14px;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+@media(max-width:860px){.reel{grid-template-columns:1fr 1fr}.reel .vid:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:16/10}}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.nums div{padding:40px 22px;border-left:1px solid var(--line)}.nums div:first-child{border-left:0}
+.nums b{display:block;font:900 clamp(36px,5vw,60px)/1 "Zen Kaku Gothic New",sans-serif}.nums b small{font-size:.38em;margin-left:4px}.nums span{font-size:14px;color:var(--sub)}
+@media(max-width:760px){.nums{grid-template-columns:1fr 1fr}.nums div:nth-child(3){border-left:0}.nums div{border-top:1px solid var(--line)}}
+.band{position:relative;color:#fff;min-height:520px;display:flex;align-items:center}
+.band .vid{position:absolute;inset:0}.band .vid::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,12,18,.88),rgba(8,12,18,.2))}
+.band .in{position:relative;z-index:2}.band h2{font-size:clamp(32px,5vw,58px)}.band p{max-width:28em;color:#e3e9f1;margin:18px 0 28px}
+</style>
+<section class="hero">
+<div class="vid"><video id="hv" autoplay muted loop playsinline poster="media/thanks.jpg"><source src="media/thanks.mp4" type="video/mp4"></video></div>
+<div class="wrap in">
+<div class="label" style="color:#ffb3a6">埼玉県久喜市の警備会社</div>
+<h1 id="h1"><span class="w">地域の</span><span class="w"><em>「ありがとう」</em>を、</span><br><span class="w">今日もつくる。</span></h1>
+<p>工事現場もお祭りも、通る人が安心して帰れるように。久喜駅西口の事務所に集まり、顔を合わせてから現場へ向かう、地元の警備会社です。</p>
+<div class="row"><a class="btn br" href="#contact">警備のご依頼・お見積り<i>→</i></a><a class="btn bw" href="#recruit">警備員として働く<i>→</i></a></div>
+<ul class="meta"><li><b>徒歩4分</b>久喜駅西口</li><li><b>20時間</b>入社後の研修</li><li><b>2業務</b>交通誘導・雑踏</li></ul>
+</div>
+<div class="tate" aria-hidden="true">久喜の安全を、まいにち。</div>
+<span class="ai">イメージ映像（AI生成）</span>
+<button id="hp" class="pz" aria-label="動画を一時停止">❚❚</button>
+<div class="scroll">SCROLL</div>
+</section>
+<div class="road"></div>
+
+<section class="sec"><div class="wrap st">
+<div class="ph rv"><img src="media/team.webp" alt="仲間と並ぶ警備員（イメージ）" loading="lazy"><span class="ai">写真はイメージ（AI生成）</span></div>
+<div class="rv"><div class="label">私たちのこと<span class="en">Our Story</span></div>
+<p class="big">朝、事務所で顔を合わせて点呼をする。<br>その日の現場と危ない所を、みんなで確かめる。<br>当たり前のことを毎日続けてきたから、<br>今日も無事に一日を終えられる。</p>
+<p class="lead">交通誘導警備と雑踏警備を中心に、久喜市から埼玉県全域の現場を守っています。創業 <em class="chk">年を確認中</em></p>
+<p style="margin-top:26px"><a class="btn bo" href="#company">会社案内を見る<i style="background:var(--soft)">→</i></a></p></div>
+</div></section>
+
+<section class="sec soft" style="padding-top:90px"><div class="wrap">
+<div class="label">ご用件はどちらですか</div><h2 class="h2" style="margin-bottom:36px">2つの入口から、お選びください。</h2>
+<div class="doors">
+<a class="door rv" href="#work"><img src="media/guide.webp" alt="交通誘導をする警備員（イメージ）" loading="lazy"><span class="go">→</span><div><small>元請け・工事会社・催しのご担当の方へ</small><h3>警備のご依頼</h3><p>交通誘導警備・雑踏警備。日にち・場所・人数を伺い、配置をご提案します。</p></div></a>
+<a class="door rv" href="#recruit"><img src="media/young.webp" alt="笑顔の警備員（イメージ）" loading="lazy"><span class="go">→</span><div><small>久喜駅から通える方へ</small><h3>働きたい方</h3><p>未経験から。研修を受けて、先輩と同じ現場からスタートします。</p></div></a>
+</div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<div class="label">現場の空気</div><h2 class="h2">教えて、教わって、<br>「ありがとう」と言われる仕事。</h2>
+<p class="lead" style="margin-bottom:36px">現場の様子を短い映像でご覧ください（すべてイメージ映像です）。</p>
+<div class="reel">
+<figure class="vid rv" style="margin:0"><figcaption>先輩が、隣で教える</figcaption><video autoplay muted loop playsinline poster="media/teach.jpg"><source src="media/teach.mp4" type="video/mp4"></video><span class="ai">イメージ映像</span></figure>
+<figure class="vid rv" style="margin:0"><figcaption>朝の点呼</figcaption><video autoplay muted loop playsinline poster="media/roll.jpg"><source src="media/roll.mp4" type="video/mp4"></video></figure>
+<figure class="vid rv" style="margin:0"><figcaption>地域の方から</figcaption><video autoplay muted loop playsinline poster="media/tea.jpg"><source src="media/tea.mp4" type="video/mp4"></video></figure>
+<figure class="vid rv wide4" style="margin:0"><figcaption>夕暮れの誘導</figcaption><video autoplay muted loop playsinline poster="media/dusk.jpg"><source src="media/dusk.mp4" type="video/mp4"></video></figure>
+</div>
+</div></section>
+
+<section><div class="wrap"><div class="nums">
+<div class="rv"><b data-n="4">4<small>分</small></b><span>久喜駅西口から事務所まで徒歩</span></div>
+<div class="rv"><b data-n="20">20<small>時間</small></b><span>入社後の新任教育（法定・基本10＋業務別10）</span></div>
+<div class="rv"><b data-n="2">2<small>業務</small></b><span>交通誘導警備・雑踏警備</span></div>
+<div class="rv"><b>全域</b><span>久喜市を中心に埼玉県内へ</span></div>
+</div></div></section>
+
+<section class="band" style="margin-top:110px">
+<div class="vid"><video autoplay muted loop playsinline poster="media/first.jpg"><source src="media/first.mp4" type="video/mp4"></video></div>
+<div class="wrap in rv"><div class="label" style="color:#ffb3a6">採用情報</div><h2>未経験から。<br>先輩と同じ現場で。</h2><p>警備の仕事がはじめての方も、法律で決められた研修を受けてから現場へ。久喜駅まで30〜40分ほどで通える方、週3日から一緒に働きませんか。</p><a class="btn br" href="#recruit">採用情報を見る<i>→</i></a></div>
+<span class="ai" style="right:22px;left:auto;bottom:22px">イメージ映像（AI生成）</span>
+</section>
+</main>
+
+<style>
+.phero{position:relative;height:clamp(340px,52vh,520px);color:#fff;display:flex;align-items:flex-end;overflow:hidden}
+.phero .bg{position:absolute;inset:0}.phero .bg img,.phero .bg video{width:100%;height:100%;object-fit:cover;transform:scale(1.08);animation:kb 14s ease-out forwards}
+@keyframes kb{to{transform:scale(1)}}
+.phero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,12,18,.1),rgba(8,12,18,.78))}
+.phero .wrap{position:relative;z-index:2;padding-bottom:46px;width:100%}.phero h1{font-size:clamp(30px,6vw,68px)}
+.phero p{margin:10px 0 0;color:#dfe6ef}.phero .ai{right:22px;left:auto;bottom:20px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+@media(max-width:860px){.two{grid-template-columns:1fr;gap:28px}}
+.tl{border-left:2px solid var(--line);margin-left:8px;padding-left:34px}
+.tl div{position:relative;padding-bottom:34px}.tl div::before{content:"";position:absolute;left:-43px;top:8px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--ink)}
+.tl div:last-child::before{background:var(--red);border-color:var(--red)}.tl b{font:900 22px/1.3 "Zen Kaku Gothic New",sans-serif}.tl p{margin:4px 0 0;color:var(--sub)}
+table.t{width:100%;border-collapse:collapse}table.t th,table.t td{text-align:left;padding:18px 12px;border-bottom:1px solid var(--line);vertical-align:top}table.t th{width:9em;color:var(--sub);font-weight:500;font-size:14px}
+.hyo{border:2px solid var(--ink);border-radius:6px;padding:22px;font-size:14px}.hyo h3{font-size:18px;text-align:center;margin-bottom:12px}
+.hyo dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;margin:0}.hyo dt{color:var(--sub)}.hyo dd{margin:0}
+.msg{background:var(--soft);border-radius:18px;padding:44px}.msg p{font-size:17px}.msg .sig{text-align:right;font-weight:700;margin-top:24px}
+</style>
+<main class="page" id="p-company">
+<section class="phero"><div class="bg"><img src="media/office.webp" alt="朝の駅前と事務所（イメージ）"></div><div class="wrap"><div class="label" style="color:#ffb3a6">会社案内</div><h1>地元・久喜で、<br>顔の見える警備を。</h1></div><span class="ai">写真はイメージ（AI生成）</span></section>
+<section class="sec"><div class="wrap two">
+<div class="msg rv"><div class="label">代表あいさつ</div><h2 style="font-size:28px;margin-bottom:18px">「今日も無事に」を、明日もつなぐ。</h2>
+<p>警備の仕事は、何も起きなかった一日が一番の成果です。私たちは毎朝、事務所で顔を合わせて点呼をし、その日の現場を一人ひとりと確かめてから送り出しています。地域の皆さまと元請けの皆さまに安心していただけるよう、教育と連絡を大切に、これからも一つひとつの現場を守ってまいります。</p>
+<p class="sig">代表取締役　森 健司</p><p style="font-size:12px;margin:0"><em class="chk">下書きです。森社長のお言葉に差し替えます</em></p></div>
+<div class="rv"><div class="label">歩み</div><div class="tl">
+<div><b>---- 年</b><p>サンユー綜合警備保障を創業 <em class="chk">年を確認中</em></p></div>
+<div><b>久喜東で営業</b><p>久喜市久喜東で交通誘導警備を中心に地域の現場を担う <em class="chk">年を確認中</em></p></div>
+<div><b>久喜中央へ移転</b><p>久喜駅西口から徒歩4分のダイマルビルⅡ 3階に事務所を移す <em class="chk">年を確認中</em></p></div>
+<div><b>2026年</b><p>ホームページを開設し、ご依頼と採用の受付をオンラインでも始める</p></div>
+</div></div>
+</div></section>
+<section class="sec soft"><div class="wrap two" style="align-items:start">
+<div class="rv"><div class="label">会社概要</div><table class="t">
+<tr><th>会社名</th><td>サンユー綜合警備保障株式会社</td></tr><tr><th>代表者</th><td>代表取締役 森 健司</td></tr>
+<tr><th>所在地</th><td>〒346-0003 埼玉県久喜市久喜中央4丁目1番36号 ダイマルビルⅡ 3F<br><small style="color:var(--sub)">JR宇都宮線・東武伊勢崎線 久喜駅西口 徒歩4分</small></td></tr>
+<tr><th>電話</th><td>0480-24-3637</td></tr><tr><th>FAX</th><td>0480-24-3638 <em class="chk">確認中</em></td></tr><tr><th>設立</th><td><em class="chk">確認中</em></td></tr>
+<tr><th>事業内容</th><td>警備業（交通誘導警備・雑踏警備）</td></tr><tr><th>法人番号</th><td>7030002040563</td></tr></table></div>
+<div class="rv"><div class="label">警備業者の標識</div><div class="hyo"><h3>警備業者　標識</h3><dl>
+<dt>認定をした公安委員会</dt><dd>埼玉県公安委員会</dd><dt>認定の番号</dt><dd>第 -------- 号 <em class="chk">確認中</em></dd><dt>有効期間</dt><dd><em class="chk">確認中</em></dd>
+<dt>名称</dt><dd>サンユー綜合警備保障株式会社</dd><dt>所在地</dt><dd>埼玉県久喜市久喜中央4丁目1番36号</dd></dl>
+<p style="font-size:12px;color:var(--sub);margin:14px 0 0">警備業法の改正（令和6年4月1日施行）により、ホームページへの標識の表示が必要です（常時使用する従業者が5人以下の場合を除く）。</p></div></div>
+</div></section>
+</main>
+
+<style>
+.svc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:center;margin-bottom:96px}
+.svc:nth-child(even){direction:rtl}.svc:nth-child(even)>*{direction:ltr}
+.svc .ph{aspect-ratio:16/11}.svc h3{font-size:clamp(26px,3.4vw,40px);margin-bottom:14px}.svc ul{padding:0;list-style:none;margin:18px 0 0}
+.svc li{padding:10px 0 10px 28px;border-bottom:1px solid var(--line);position:relative}.svc li::before{content:"";position:absolute;left:0;top:21px;width:14px;height:3px;background:var(--red)}
+@media(max-width:860px){.svc{grid-template-columns:1fr;gap:24px;margin-bottom:64px}.svc:nth-child(even){direction:ltr}}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:f}
+.flow div{background:var(--bg);border-radius:14px;padding:26px 22px;counter-increment:f;position:relative}
+.flow div::before{content:counter(f);font:900 44px/1 "Zen Kaku Gothic New",sans-serif;color:var(--red);display:block;margin-bottom:12px}
+.flow b{font-size:18px}.flow p{margin:6px 0 0;font-size:14px;color:var(--sub)}
+@media(max-width:860px){.flow{grid-template-columns:1fr 1fr}}
+.area{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.area span{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;background:var(--bg)}
+.area span.c{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+</style>
+<main class="page" id="p-work">
+<section class="phero"><div class="bg"><img src="media/guide.webp" alt="交通誘導（イメージ）"></div><div class="wrap"><div class="label" style="color:#ffb3a6">業務案内</div><h1>現場の車と人を、<br>安全に通す。</h1><p>警備業法 第2条第1項 第2号業務</p></div><span class="ai">写真はイメージ（AI生成）</span></section>
+<section class="sec"><div class="wrap">
+<div class="svc"><div class="ph rv"><img src="media/guide.webp" alt="" loading="lazy"><span class="ai">イメージ</span></div><div class="rv"><div class="label">交通誘導警備</div><h3>工事の現場を止めず、<br>通る人を待たせすぎない。</h3><p>道路工事・建築現場・駐車場の出入口で、車両と歩行者を誘導します。片側交互通行や工事車両の出入りも、合図と声かけで事故を防ぎます。</p><ul><li>道路・水道・電気・通信の工事</li><li>建築・解体現場の車両出入口</li><li>商業施設などの駐車場</li></ul></div></div>
+<div class="svc"><div class="ph rv"><img src="media/festival.webp" alt="" loading="lazy"><span class="ai">イメージ</span></div><div class="rv"><div class="label">雑踏警備</div><h3>人が集まる日を、<br>楽しい思い出のまま終える。</h3><p>お祭り・地域行事・スポーツ大会・催し物の会場で、来場者の流れを整え、混雑による事故を防ぎます。開催前の配置のご相談から承ります。</p><ul><li>お祭り・花火大会・地域行事</li><li>スポーツ大会・学校行事</li><li>店舗の開店・催し物</li></ul></div></div>
+</div></section>
+<section class="sec soft" id="jisseki"><div class="wrap">
+<div class="label">現場の実績<span class="en">Works</span></div><h2 class="h2">数字で見る、サンユーの現場。</h2>
+<p class="lead">元請けの皆さまのお名前は出さず、工事の種類・場所・人数だけでご紹介します。働く方には「どんな現場で、何人で動くか」の目安にもなります。</p>
+<div class="jnum">
+<div><b>— <small>現場/年</small></b><span>年間の現場数</span><em class="chk">森社長に確認中</em></div>
+<div><b>— <small>市町</small></b><span>対応した市町の数</span><em class="chk">確認中</em></div>
+<div><b>— <small>名</small></b><span>交通誘導2級の資格者</span><em class="chk">確認中</em></div>
+<div><b>20 <small>時間</small></b><span>入社後の研修（法定）</span></div>
+</div>
+<div class="jmix"><span style="flex:4" class="m1">道路</span><span style="flex:2" class="m2">水道・ガス</span><span style="flex:2" class="m3">電気・通信</span><span style="flex:1" class="m4">建築</span><span style="flex:1" class="m5">催し</span></div>
+<p class="jmn">工事の種類の割合（<em class="chk">幅は見本です。実際の割合に入れ替えます</em>）</p>
+<div class="jf" id="jf"><button class="on" data-k="all">すべて</button><button data-k="road">道路</button><button data-k="water">水道・ガス</button><button data-k="elec">電気・通信</button><button data-k="event">催し</button></div>
+<div class="jc" id="jc">
+<article data-k="road"><small>道路</small><h3>市道の舗装の打ち替え</h3><dl><dt>場所</dt><dd>久喜市内</dd><dt>時期</dt><dd>—年—月</dd><dt>人数</dt><dd>2名・日勤</dd></dl><p>片側交互通行。通学の時間は人を増やし、子どもの横断を優先しました。</p></article>
+<article data-k="water"><small>水道・ガス</small><h3>水道管の入れ替え</h3><dl><dt>場所</dt><dd>幸手市内</dd><dt>時期</dt><dd>—年—月</dd><dt>人数</dt><dd>2名・日勤</dd></dl><p>住宅街の出入口に立ち、車の出入りを一台ずつ案内しました。</p></article>
+<article data-k="elec"><small>電気・通信</small><h3>電柱まわりの工事</h3><dl><dt>場所</dt><dd>白岡市内</dd><dt>時期</dt><dd>—年—月</dd><dt>人数</dt><dd>1〜2名</dd></dl><p>短い時間の工事でも、合図と声かけで止める時間を短くしました。</p></article>
+<article data-k="event"><small>催し</small><h3>地域のお祭りの会場</h3><dl><dt>場所</dt><dd>久喜市内</dd><dt>時期</dt><dd>—年—月</dd><dt>人数</dt><dd>—名</dd></dl><p>来場の流れを分け、帰りの混雑の時間に人を寄せました。</p></article>
+</div>
+<p class="jmn">上のカードは書き方の見本です（<em class="chk">実際の現場に入れ替えます。元請け名・場所の番地・人の顔は載せません</em>）。</p>
+</div></section>
+<section class="sec"><div class="wrap">
+<div class="label">安心してお任せいただくために</div><h2 class="h2" style="margin-bottom:34px">ご依頼の前に、確かめていただけること。</h2>
+<div class="why">
+<div class="rv"><b>検定資格者の配置</b><p>交通誘導警備業務検定の資格者が必要な現場にも対応します。資格者 <em class="chk">人数を確認中</em></p></div>
+<div class="rv"><b>万一への備え</b><p>賠償責任保険への加入 <em class="chk">確認中</em></p></div>
+<div class="rv"><b>急なご依頼</b><p>当日・前日のご依頼への対応 <em class="chk">確認中</em>。まずはお電話ください。</p></div>
+<div class="rv"><b>業務報告書</b><p>終了後に、配置人数と時間を記した報告書をお渡しします <em class="chk">様式を確認中</em></p></div>
+<div class="rv"><b>主なお取引先</b><p>建設会社・設備工事会社・自治体の催しなど <em class="chk">掲載してよい範囲を確認中</em></p></div>
+<div class="rv"><b>警備業の認定</b><p>埼玉県公安委員会の認定を受けた警備業者です <em class="chk">認定番号を確認中</em></p></div>
+</div></div></section>
+<section class="sec soft"><div class="wrap">
+<div class="label">ご依頼の流れ</div><h2 class="h2" style="margin-bottom:34px">お電話1本、フォーム1分から。</h2>
+<div class="flow"><div class="rv"><b>ご相談</b><p>日にち・場所・人数を、お電話かフォームでお知らせください。</p></div><div class="rv"><b>お見積り</b><p>現場の条件を伺い、必要な人数と配置をご提案します。</p></div><div class="rv"><b>当日の配置</b><p>事務所で点呼をして、時間どおりに現場へ向かいます。</p></div><div class="rv"><b>完了のご報告</b><p>終了の連絡と、必要に応じて業務報告書をお渡しします。</p></div></div>
+<div style="margin-top:64px" class="rv"><div class="label">対応エリア</div><h3 style="font-size:26px">久喜市を中心に、埼玉県全域と近隣へ。</h3>
+<div class="area"><span class="c">久喜市</span><span>幸手市</span><span>白岡市</span><span>蓮田市</span><span>加須市</span><span>春日部市</span><span>杉戸町</span><span>宮代町</span><span>伊奈町</span><span>上尾市</span><span>さいたま市</span><span>ほか県内・近隣</span></div></div>
+<p style="margin-top:48px"><a class="btn br" href="#contact">ご依頼・お見積りへ<i>→</i></a></p>
+</div></section>
+</main>
+
+<style>
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.why div{border-top:3px solid var(--ink);padding-top:20px}.why b{display:block;font:900 22px/1.4 "Zen Kaku Gothic New",sans-serif;margin-bottom:8px}.why p{margin:0;color:var(--sub);font-size:15px}
+@media(max-width:860px){.why{grid-template-columns:1fr}}
+.day{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.day .vid{border-radius:16px;aspect-ratio:16/10}
+.day ol{list-style:none;padding:0;margin:0}.day li{display:grid;grid-template-columns:80px minmax(0,1fr);gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.day li b{font:900 22px/1.3 "Zen Kaku Gothic New",sans-serif;color:var(--red)}
+@media(max-width:860px){.day{grid-template-columns:1fr}}
+.mates{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:16px}
+.mates .ph{aspect-ratio:3/4}.mates .ph:last-child{aspect-ratio:auto}
+.mates figcaption{position:absolute;left:16px;right:16px;bottom:16px;color:#fff;font-weight:700;z-index:3;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.mates .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(0,0,0,.6))}
+@media(max-width:760px){.mates{grid-template-columns:1fr 1fr}.mates .ph:last-child{grid-column:span 2;aspect-ratio:16/10}}
+.steps{display:flex;gap:0;flex-wrap:wrap}.steps div{flex:1;min-width:160px;padding:22px;border:1px solid var(--line);margin:-1px 0 0 -1px;background:var(--bg)}
+.steps b{display:block;font:900 18px/1.4 "Zen Kaku Gothic New",sans-serif}.steps small{color:var(--red);font-weight:700}
+</style>
+<main class="page" id="p-guide">
+<section class="sec gd-hero"><div class="wrap gd-hw"><div>
+<div class="label">はじめての方へ<span class="en">Getting started</span></div>
+<h1 class="h2">久喜で、交通誘導警備を<br>はじめる方へ。</h1>
+<p class="lead">「警備員って何をするの？」「自分でもなれる？」——そんな方のために、仕事の中身、応募の条件、資格、そして久喜での暮らしをまとめました。</p>
+<nav class="gd-toc" aria-label="このページの目次"><a href="#guide" data-jump="g1">仕事の中身</a><a href="#guide" data-jump="g2">応募の条件</a><a href="#guide" data-jump="g3">資格</a><a href="#guide" data-jump="g4">久喜の暮らし</a><a href="#guide" data-jump="g5">応募から入社まで</a><a href="#guide" data-jump="g6">よくある質問</a></nav>
+</div><figure class="ph gd-ph"><img src="media/intl_tm.webp" alt="先輩と休憩中の警備員（イメージ）"><figcaption>先輩がそばで教えます（イメージ）</figcaption></figure></div></section>
+
+<section class="sec soft" id="g1"><div class="wrap">
+<h2 class="h2">交通誘導警備員とは</h2>
+<p class="lead">工事現場、イベント会場、お店の駐車場などで、車や歩く人を安全に案内し、事故を防ぐ仕事です。法律（警備業法）では「2号警備」と呼ばれ、人や車が混み合う場所や、通るのが危ない場所で事故を防ぐ仕事と決められています。</p>
+<p class="gd-sub">こんな場所で働きます</p>
+<div class="sc-big">
+<article class="sc rv"><figure><img src="media/scene_event.webp" alt="お祭りの会場で、光る誘導灯で人の流れを案内する警備員（イメージ）" loading="lazy"><span class="sc-tag">イベント・お祭り</span></figure>
+<div class="sc-b"><h3>人の流れをつくる、雑踏警備</h3><dl><dt>何をする</dt><dd>会場の出入口や通路で、来た人の流れを案内し、混み合う所が危なくならないように見守ります。</dd><dt>時間帯</dt><dd>イベントの開催時間に合わせて。土日や夕方からの現場もあります。</dd><dt>はじめての方へ</dt><dd>立つ場所と合図は、朝の打ち合わせで決まっています。困ったら無線ですぐ先輩に相談できます。</dd></dl></div></article>
+<article class="sc rv"><figure><img src="media/scene_parking.webp" alt="ショッピングセンターの駐車場で車を案内する警備員（イメージ）" loading="lazy"><span class="sc-tag">お店の駐車場</span></figure>
+<div class="sc-b"><h3>買い物のお客さまを迎える、駐車場の案内</h3><dl><dt>何をする</dt><dd>大きなお店の駐車場や出入口で、車を空いている場所へ案内し、歩く人と車がぶつからないようにします。</dd><dt>時間帯</dt><dd>お店の営業時間に合わせた昼の仕事が中心です。週末やセールの日に多くなります。</dd><dt>はじめての方へ</dt><dd>明るい時間の、決まった場所での案内なので、最初の現場に向いています。</dd></dl></div></article>
+</div>
+<div class="sc-sm">
+<article class="sc rv"><figure><img src="media/guide.webp" alt="道路工事の現場で車を案内する警備員（イメージ）" loading="lazy"><span class="sc-tag">片側交互通行</span></figure>
+<div class="sc-b"><h3>道路工事の交通整理</h3><p>道路の片側をふさぐ工事で、もう1人の警備員と無線で合図を合わせ、両方向の車を交代で通します。</p></div></article>
+<article class="sc rv"><figure><img src="media/thanks.jpg" alt="工事現場の前で歩く人を案内する警備員（イメージ）" loading="lazy"><span class="sc-tag">工事現場の出入口</span></figure>
+<div class="sc-b"><h3>歩く人と工事車両を守る</h3><p>ダンプや作業車が出入りするとき、歩く人や自転車をいったん止めて、安全に通します。</p></div></article>
+<article class="sc rv"><figure><img src="media/scene_night.webp" alt="夜の道路工事で光る誘導灯を使う警備員（イメージ）" loading="lazy"><span class="sc-tag">夜間の工事</span></figure>
+<div class="sc-b"><h3>夜の道路を明るく守る</h3><p>交通の少ない夜に行う工事で、光る誘導灯を使って車を案内します。<em class="chk">夜勤の手当は確認中</em></p></div></article>
+</div>
+<p class="gd-more">写真はAIで作ったイメージです。1日の流れは <a href="#recruit">採用情報</a> でご覧いただけます。</p>
+</div></section>
+
+<section class="sec" id="g1b"><div class="wrap">
+<h2 class="h2">大変なところも、先にお伝えします</h2>
+<p class="lead">入ってから「思っていたのと違う」とならないよう、外の仕事ならではの大変さと、その時の工夫をまとめました。</p>
+<div class="gd-cards">
+<div class="gc rv"><b>夏の暑さ・冬の寒さ</b><p>外に立つ仕事です。休憩は交代でとり、水分をこまめにとります。夏の暑さ対策は、法律でも会社の義務になっています。<em class="chk">貸し出す暑さ・寒さ対策の道具は確認中</em></p></div>
+<div class="gc rv"><b>立ったままの時間</b><p>基本は立ち仕事です。休憩の時間と場所は、朝の打ち合わせで決めます。</p></div>
+<div class="gc rv"><b>雨の日</b><p>雨具をつけて立つ日もあります。足元と見通しに気をつけて、いつもより声をかけ合います。<em class="chk">雨で中止の日の扱いは確認中</em></p></div>
+</div>
+</div></section>
+<section class="sec" id="g2"><div class="wrap">
+<h2 class="h2">応募の条件</h2>
+<table class="t gd-t">
+<tr><th>年齢</th><td>18歳以上（警備業法で、18歳未満は警備員になれません）</td></tr>
+<tr><th>法律の条件</th><td>警備業法で決められた「警備員になれない場合」に当たらないこと。たとえば、破産して復権していない方、刑の執行が終わって5年たっていない方などです。入社のときに書類で確認します。</td></tr>
+<tr><th>入社後の研修</th><td>はじめての方は、法律で決められた研修（新任教育）を20時間以上受けてから現場に出ます。研修の時間も勤務時間としてお給料が出ます。<em class="chk">金額は確認中</em></td></tr>
+<tr><th>外国籍の方</th><td>永住者・日本人の配偶者等・永住者の配偶者等・定住者など、仕事の制限がない在留資格の方。在留カードで確認します。</td></tr>
+<tr><th>日本語</th><td><b>日本語能力試験 N3 くらいが会社の目安</b>です。法律の決まりではありません。研修や無線の指示が分かり、危ないことを伝えられるか、面接の会話で確かめます。</td></tr>
+<tr><th>経験・資格</th><td>なくて大丈夫です。</td></tr>
+</table>
+</div></section>
+
+<section class="sec soft" id="g3"><div class="wrap">
+<h2 class="h2">資格について</h2>
+<p class="lead">はじめは資格がなくても働けます。経験を積んだら、国家資格の「交通誘導警備業務検定」（2級・1級）にも挑戦できます。</p>
+<div class="gd-cards">
+<div class="gc rv"><b>2級</b><p>交通誘導の基本の資格です。高速道路や、埼玉県が指定した道路の工事では、合格者を置くことが決められています。合格すると、入社時の研修が短くなります。</p></div>
+<div class="gc rv"><b>1級</b><p>2級に合格してから1年以上の経験で受けられる、現場をまとめる人のための資格です。</p></div>
+<div class="gc rv"><b>取得の応援</b><p>受験の準備や費用の扱いは、いま決めているところです。<em class="chk">森社長に確認中</em></p></div>
+</div>
+</div></section>
+
+<section class="sec" id="g4"><div class="wrap">
+<h2 class="h2">久喜の暮らし</h2>
+<p class="lead">事務所は久喜駅から歩いて4分。2つの路線が使えて都心へ出やすく、駅のまわりで毎日の買い物が済む街です。</p>
+<div class="gd-life">
+<div class="gl rv"><span class="gi">🚃</span><b>電車で都心へ</b><p>久喜駅はJR宇都宮線と東武伊勢崎線の2路線。JRは東京駅・新宿駅方面へ乗り換えなしで行けます。上野駅から普通電車で約46分です（JRの時刻表の一例。ダイヤの変更で変わります）。</p></div>
+<div class="gl rv"><span class="gi">🗺️</span><b>近くの町から通う</b><p>同じJR宇都宮線なら、白岡駅から6分、栗橋駅から8分ほどで久喜駅に着きます（JRの時刻表の一例。ダイヤの変更で変わります）。<em class="chk">車で通えるか・駐車場は確認中</em></p></div>
+<div class="gl rv"><span class="gi">🛒</span><b>駅前で買い物</b><p>駅前のショッピングセンターに生鮮食品の売り場（夜9時まで）があり、駅の中にはドラッグストアも。仕事帰りに買い物を済ませられます。</p></div>
+<div class="gl rv"><span class="gi">🏠</span><b>家賃の目安</b><p>久喜駅のまわりは、ワンルームで約4.2万円、1LDKで約5.85万円が相場です（2024年9月時点の賃貸情報サイトの相場。時期や部屋で変わります）。</p></div>
+<div class="gl rv"><span class="gi">🛏️</span><b>住まい（寮）</b><p>寮の用意は、いま調整中です。使えるかどうか・費用・設備は、決まりしだいここに載せます。それまでは、お部屋探しのご相談にのります。<em class="chk">森社長に確認中</em></p></div>
+<div class="gl rv"><span class="gi">🌙</span><b>朝早い日・夜遅い日</b><p>駅から少し離れると、夜遅くまで開いているお店は多くありません。買い物は駅前で、帰り道に済ませるのがおすすめです。</p></div>
+<div class="gl rv"><span class="gi">🌏</span><b>外国出身の方の相談先</b><p>埼玉県の「外国人総合相談センター埼玉」（048-833-3296）で、英語・タガログ語・ポルトガル語・ベトナム語・やさしい日本語などの相談ができます（平日9時〜16時）。</p></div>
+</div>
+<p class="gd-more" style="font-size:13px;color:var(--sub)">病院・役所までの道のりは、現地で確かめてから載せます。<em class="chk">確認中</em></p>
+</div></section>
+
+<section class="sec soft" id="g5"><div class="wrap">
+<h2 class="h2">応募から入社まで</h2>
+<ol class="farflow">
+<li><b>LINEかお電話で応募</b><span>履歴書は後からで大丈夫です。</span></li>
+<li><b>面接</b><span>事務所かスマホで。仕事の中身と条件をご説明します。</span></li>
+<li><b>書類の確認</b><span>法律で決められた書類と、外国籍の方は在留カードを確認します。</span></li>
+<li><b>研修（新任教育）</b><span>20時間以上。先輩が現場の動きから教えます。</span></li>
+<li><b>初めての現場</b><span>はじめは先輩と同じ現場に入ります。</span></li>
+</ol>
+<div class="lcta" style="margin-top:28px"><a class="btn br" href="#contact">応募する</a><a class="btn bo" href="tel:0480243637">電話する&nbsp;0480-24-3637</a></div>
+</div></section>
+
+<section class="sec" id="g6"><div class="wrap">
+<h2 class="h2">よくある質問</h2>
+<div class="gd-faq">
+<details><summary>未経験でも応募できますか？</summary><p>はい。入社後に20時間以上の研修を受けてから現場に出ます。</p></details>
+<details><summary>何歳から働けますか？</summary><p>18歳以上であれば応募できます。体力に合わせた現場もご相談ください。</p></details>
+<details><summary>外国籍でも働けますか？</summary><p>永住者・日本人の配偶者等・永住者の配偶者等・定住者など、仕事の制限がない在留資格の方が対象です。在留カードで確認します。</p></details>
+<details><summary>日本語はどのくらい必要ですか？</summary><p>日本語能力試験N3くらいが会社の目安です（法律の決まりではありません）。面接の会話で確認します。</p></details>
+<details><summary>研修中もお給料は出ますか？</summary><p>はい。研修の時間も勤務時間です。金額は確認中です。</p></details>
+<details><summary>資格がなくても始められますか？</summary><p>はい。経験を積んでから交通誘導警備業務検定（2級・1級）に挑戦できます。</p></details>
+</div>
+</div></section>
+<script>document.querySelectorAll('.gd-toc a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.getElementById(a.dataset.jump).scrollIntoView({behavior:'smooth'})}));</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "未経験でも応募できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。入社後に20時間以上の研修を受けてから現場に出ます。"}}, {"@type": "Question", "name": "何歳から働けますか？", "acceptedAnswer": {"@type": "Answer", "text": "18歳以上であれば応募できます。体力に合わせた現場もご相談ください。"}}, {"@type": "Question", "name": "外国籍でも働けますか？", "acceptedAnswer": {"@type": "Answer", "text": "永住者・日本人の配偶者等・永住者の配偶者等・定住者など、仕事の制限がない在留資格の方が対象です。在留カードで確認します。"}}, {"@type": "Question", "name": "日本語はどのくらい必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "日本語能力試験N3くらいが会社の目安です（法律の決まりではありません）。面接の会話で確認します。"}}, {"@type": "Question", "name": "研修中もお給料は出ますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。研修の時間も勤務時間です。金額は確認中です。"}}, {"@type": "Question", "name": "資格がなくても始められますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。経験を積んでから交通誘導警備業務検定（2級・1級）に挑戦できます。"}}]}</script>
+</main>
+
+<main class="page" id="p-recruit">
+<section class="phero" style="height:clamp(420px,70vh,680px)"><div class="bg"><video autoplay muted loop playsinline poster="media/teach.jpg"><source src="media/teach.mp4" type="video/mp4"></video></div><div class="wrap"><div class="label" style="color:#ffb3a6">採用情報｜交通誘導警備スタッフ</div><h1><span class="w">はじめての現場も、</span><br><span class="w">となりに</span><span class="w">先輩がいる。</span></h1><p>久喜駅から通える方、週3日から。未経験の方も、研修から始められます。</p></div><span class="ai">イメージ映像（AI生成）</span></section>
+<section class="sec" id="tr" hidden><div class="wrap"><div class="trc" id="trc">
+<h2 data-k="h"></h2><p class="ll" data-k="l"></p>
+<dl><dt data-k="wt"></dt><dd data-k="w"></dd><dt data-k="jt"></dt><dd data-k="j"></dd><dt data-k="pt"></dt><dd><em class="chk" data-k="pv"></em></dd></dl>
+<div class="lcta"><a class="btn br" href="#contact" data-k="c1"></a><a class="btn bo" href="tel:0480243637"><span data-k="c2"></span>&nbsp;0480-24-3637</a></div>
+<p class="trn"><span data-k="note"></span>（翻訳は公開前に確認します）</p>
+</div></div></section>
+<section class="sec"><div class="wrap">
+<div class="label">選ばれる3つのわけ</div><h2 class="h2" style="margin-bottom:40px">安心して始められる理由。</h2>
+<div class="why"><div class="rv"><b>研修を受けてから現場へ</b><p>法律で決められた新任教育（基本10時間＋業務別10時間）を受けてから現場に出ます。</p></div><div class="rv"><b>先輩と同じ現場から</b><p>最初は先輩と同じ現場で、合図の出し方や立ち位置を隣で覚えます。</p></div><div class="rv"><b>久喜の事務所に集合</b><p>久喜駅西口の事務所で点呼をしてから出発。直行直帰の現場もあります。</p></div></div>
+</div></section>
+<section class="sec soft"><div class="wrap day">
+<div class="vid rv"><video autoplay muted loop playsinline poster="media/roll.jpg"><source src="media/roll.mp4" type="video/mp4"></video><span class="ai">イメージ映像（AI生成）</span></div>
+<div class="rv"><div class="label">1日の流れ</div><h2 style="font-size:32px;margin-bottom:14px">朝の点呼から、終わりの報告まで。</h2><ol>
+<li><b>7:30</b><span>久喜の事務所に集合・点呼</span></li><li><b>8:00</b><span>現場へ移動。朝礼で作業と危ない場所を確認</span></li><li><b>8:30</b><span>誘導スタート。休憩は交代でしっかり</span></li><li><b>17:00</b><span>終了を報告して解散</span></li></ol>
+<p style="font-size:13px;color:var(--sub)">時刻は一例です。現場によって変わります。</p></div>
+</div></section>
+<section class="sec"><div class="wrap">
+<div class="label">働く仲間</div><h2 class="h2" style="margin-bottom:34px">年齢も経歴も、いろいろな仲間がいます。</h2>
+<div class="mates">
+<figure class="ph rv" style="margin:0"><img src="media/senior.webp" alt="" loading="lazy"><figcaption>お昼は現場で、交代で休憩</figcaption></figure>
+<figure class="ph rv" style="margin:0"><img src="media/young.webp" alt="" loading="lazy"><figcaption>未経験からのスタートも</figcaption></figure>
+<figure class="ph rv" style="margin:0"><img src="media/team.webp" alt="" loading="lazy"><figcaption>現場ごとにチームで動きます</figcaption></figure>
+</div>
+<div class="mates" style="margin-top:16px">
+<figure class="ph rv" style="margin:0"><img src="media/intl_pk.webp" alt="" loading="lazy"><figcaption>パキスタン出身の仲間</figcaption></figure>
+<figure class="ph rv" style="margin:0"><img src="media/intl_ph.webp" alt="" loading="lazy"><figcaption>フィリピン出身の仲間</figcaption></figure>
+<figure class="ph rv" style="margin:0"><img src="media/intl_tm.webp" alt="" loading="lazy"><figcaption>国も年齢も、いろいろ</figcaption></figure>
+</div>
+<p style="font-size:13px;color:var(--sub);margin-top:12px">写真はイメージ（AI生成）です。公開前に実際の仲間の写真（掲載の同意をいただいた方のみ）に差し替えます。</p>
+</div></section>
+<section class="sec soft" id="reach"><div class="wrap">
+<div class="label">地域とのつながり<span class="en">With our community</span></div>
+<h2 class="h2">地域と一緒に、仲間を増やす。</h2>
+<p class="lead">求人を出して待つだけでなく、仕事を探している方の近くへ、私たちから出向いていきます。</p>
+<div class="reach">
+<div class="rc rv"><span class="st on">実施中</span><b>6つの言葉で読める求人</b><p>日本語・英語・ウルドゥー語・タガログ語・ポルトガル語・ベトナム語。右上の「Language」から切り替えられます。</p></div>
+<div class="rc rv"><span class="st">はじめます</span><b>仕事探しの相談窓口との連携</b><p>公共の就職窓口や、市の暮らしの相談窓口と連絡を取り、働きたい方をご紹介いただけるようにします。</p></div>
+<div class="rc rv"><span class="st">はじめます</span><b>外国出身の方の相談窓口・交流の場へのご案内</b><p>外国出身の方が集まる相談窓口や交流の場に、いろいろな言葉の求人をお届けします。</p></div>
+<div class="rc rv"><span class="st">はじめます</span><b>地域の日本語教室・国際交流への協力</b><p>地域で暮らす外国出身の方との交流の場に参加し、仕事のことも気軽に聞いていただける関係をつくります。</p></div>
+<div class="rc rv"><span class="st">はじめます</span><b>仲間からの紹介</b><p>今働いている仲間の家族や友人を、安心して迎えられる紹介のしくみを整えます。</p></div>
+</div>
+<p class="jmn">「はじめます」の取り組みは、開始の時期を決めているところです。<em class="chk">開始時期は森社長と確認中</em></p>
+</div></section>
+<section class="sec" id="far"><div class="wrap">
+<div class="label">遠くにお住まいの方へ<span class="en">From afar</span></div><h2 class="h2">来る前に決まる。<br>来てから困らない。</h2>
+<p class="lead">今の住まいが久喜から遠い方も、久喜駅まで通える場所に住んでいただければ応募できます。面接はスマホででき、住まいの相談にものります。 <em class="chk">この段は、住まいと交通費の決まりが確定してから公開します</em></p>
+<ol class="farflow">
+<li><b>LINEかお電話で応募</b><span>最寄り駅と、引っ越しの予定を教えてください。</span></li>
+<li><b>スマホで面接</b><span>来ていただく前に、採用かどうかが決まります。</span></li>
+<li><b>住まいの相談</b><span>家賃の手助け、または会社が借りたお部屋（1人1室）をご案内します。<em class="chk">内容は森社長に確認中</em></span></li>
+<li><b>初出勤</b><span>久喜に来る日の交通費は、初回のお給料でお支払いします。<em class="chk">上限・条件は確認中</em></span></li>
+</ol>
+<p class="jmn">会社が借りたお部屋は相部屋ではありません。寮の費用をお給料から差し引く場合は、法律で決められた取り決めをしたうえで、事前にお知らせします。</p>
+</div></section>
+<section class="sec soft"><div class="wrap two" style="align-items:start">
+<div class="rv"><div class="label">募集要項</div><table class="t">
+<tr><th>仕事内容</th><td>工事現場・イベント会場での交通誘導・雑踏警備</td></tr>
+<tr><th>給与</th><td>日給 <em class="chk">最新の条件を確認中</em></td></tr><tr><th>支払い</th><td>週払いの可否 <em class="chk">確認中</em></td></tr><tr><th>寮</th><td><em class="chk">確認中</em></td></tr>
+<tr><th>勤務地</th><td>久喜市を中心に埼玉県全域と近隣。久喜駅西口の事務所に集合</td></tr>
+<tr><th>勤務時間</th><td>日勤 8:00〜17:00 など（現場による） <em class="chk">確認中</em></td></tr>
+<tr><th>休日</th><td>シフト制 <em class="chk">確認中</em></td></tr>
+<tr><th>雇用の形</th><td><em class="chk">確認中</em></td></tr>
+<tr><th>交通費</th><td><em class="chk">確認中</em></td></tr>
+<tr><th>社会保険</th><td><em class="chk">確認中</em></td></tr>
+<tr><th>制服・道具</th><td>貸与 <em class="chk">範囲を確認中</em></td></tr>
+<tr><th>応募の条件</th><td>久喜駅まで30〜40分ほどで通える方／週3日以上働ける方<br><small style="color:var(--sub)">18歳以上の方（警備業法第14条により、18歳未満の方は警備員になれません）</small></td></tr></table></div>
+<div class="rv"><div class="label">応募から働くまで</div><div class="steps"><div><small>STEP 1</small><b>フォームか電話で応募</b></div><div><small>STEP 2</small><b>事務所で面接</b></div><div><small>STEP 3</small><b>新任教育（20時間）</b></div><div><small>STEP 4</small><b>先輩と同じ現場へ</b></div></div>
+<p style="margin-top:28px"><a class="btn br" href="#contact">応募フォームへ<i>→</i></a></p></div>
+</div></section>
+</main>
+
+<style>
+.tabs{display:flex;gap:8px;margin-bottom:24px}.tabs button{border:1.5px solid var(--ink);background:none;color:var(--ink);border-radius:999px;padding:10px 20px;font:700 15px "Noto Sans JP",sans-serif;cursor:pointer;min-height:44px}
+.tabs button.on{background:var(--ink);color:var(--bg)}
+details{border-bottom:1px solid var(--line)}summary{list-style:none;cursor:pointer;padding:22px 44px 22px 0;font-weight:700;font-size:17px;position:relative}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";position:absolute;right:6px;top:16px;font-size:28px;font-weight:400;transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}details p{margin:0 0 22px;color:var(--sub)}
+</style>
+<main class="page" id="p-faq">
+<section class="phero" style="height:clamp(280px,40vh,400px)"><div class="bg"><img src="media/festival.webp" alt=""></div><div class="wrap"><div class="label" style="color:#ffb3a6">よくある質問</div><h1>よくいただくご質問</h1></div><span class="ai">写真はイメージ（AI生成）</span></section>
+<section class="sec"><div class="wrap" style="max-width:860px">
+<div class="tabs"><button class="on" data-t="q1">ご依頼の方</button><button data-t="q2">働きたい方</button></div>
+<div id="q1">
+<details><summary>何日前までに依頼すればよいですか？</summary><p>日程と人数が決まりしだい、お早めにご連絡ください。急ぎのご依頼もまずはお電話でご相談ください。 <em class="chk">受付の目安日数を確認中</em></p></details>
+<details><summary>1人・1日だけでも頼めますか？</summary><p>現場の条件を伺ってご案内します。お気軽にご相談ください。</p></details>
+<details><summary>見積もりは無料ですか？</summary><p><em class="chk">森社長に確認中</em></p></details>
+<details><summary>どの地域まで来てもらえますか？</summary><p>久喜市を中心に、埼玉県全域と近隣エリアに対応しています。</p></details>
+<details><summary>検定資格を持つ警備員を配置できますか？</summary><p>交通誘導警備業務検定の資格者の配置が必要な現場は、事前にお知らせください。 <em class="chk">資格者の人数を確認中</em></p></details>
+</div>
+<div id="q2" hidden>
+<details><summary>未経験でも働けますか？</summary><p>はい。入社後に法律で決められた新任教育（基本10時間＋業務別10時間）を受けてから現場に出ます。最初は先輩と同じ現場で覚えます。</p></details>
+<details><summary>週何日から働けますか？</summary><p>週3日以上働ける方を募集しています。</p></details>
+<details><summary>どこに集合しますか？</summary><p>久喜駅西口から徒歩4分の事務所に集合・点呼してから現場へ向かいます。直行直帰の現場もあります。</p></details>
+<details><summary>制服や道具は用意してもらえますか？</summary><p><em class="chk">貸与の範囲を確認中</em></p></details>
+<details><summary>応募の時に何を書けばいいですか？</summary><p>最寄り駅、久喜駅までの通勤時間、週に働ける日数を教えてください。</p></details>
+</div>
+</div></section>
+</main>
+
+<style>
+.forms{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px}
+@media(max-width:860px){.forms{grid-template-columns:1fr}}
+form{background:var(--bg);border-radius:18px;padding:34px;border:1px solid var(--line)}
+form h3{font-size:24px;margin-bottom:6px}form .note{font-size:13px;color:var(--sub);margin:0 0 14px}
+label{display:block;font-size:14px;font-weight:500;margin:16px 0 6px}
+input,select{width:100%;font:16px "Noto Sans JP",sans-serif;padding:13px;border:1px solid var(--line);border-radius:8px;background:var(--soft);color:var(--ink)}
+input:focus,select:focus{outline:3px solid color-mix(in srgb,var(--red) 35%,transparent);border-color:var(--red)}
+form button{margin-top:22px;width:100%}.fmsg{margin-top:12px;font-size:14px;color:var(--red);min-height:1.4em}
+.bigtel{display:flex;flex-wrap:wrap;align-items:center;gap:20px;background:var(--night);color:#fff;border-radius:18px;padding:32px 36px;margin-bottom:26px}
+.bigtel b{font:900 clamp(32px,5vw,52px)/1 "Zen Kaku Gothic New",sans-serif;letter-spacing:.02em}
+</style>
+<main class="page" id="p-contact">
+<section class="phero" style="height:clamp(280px,40vh,400px)"><div class="bg"><video autoplay muted loop playsinline poster="media/tea.jpg"><source src="media/tea.mp4" type="video/mp4"></video></div><div class="wrap"><div class="label" style="color:#ffb3a6">お問い合わせ</div><h1>ご依頼も、ご応募も。</h1></div><span class="ai">イメージ映像（AI生成）</span></section>
+<section class="sec soft"><div class="wrap">
+<div class="bigtel rv"><span>お電話</span><b>0480-24-3637</b><span style="color:#cfd8e3;font-size:14px">受付時間 <em class="chk">確認中</em></span></div>
+<div class="forms">
+<form class="rv"><h3>警備のご依頼・お見積り</h3><p class="note">1分ほどで入力できます。担当からご連絡します。</p>
+<label for="r1">会社名・ご担当者名</label><input id="r1" autocomplete="organization">
+<label for="r2">お電話番号</label><input id="r2" type="tel" autocomplete="tel">
+<label for="r3">警備の種類</label><select id="r3"><option>交通誘導警備</option><option>雑踏警備（イベント等）</option><option>わからないので相談したい</option></select>
+<label for="r4">日にち・期間</label><input id="r4" placeholder="例）1月15日〜20日の日中">
+<label for="r5">場所</label><input id="r5" placeholder="例）久喜市内の道路工事">
+<label for="r6">必要な人数（わかれば）</label><input id="r6" inputmode="numeric">
+<label style="display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13px;margin-top:20px"><input type="checkbox" required style="width:20px;height:20px;margin-top:2px"><span>入力いただいた個人情報は、ご依頼・ご応募へのご連絡のためだけに使い、ご本人の同意なく第三者に渡しません。内容に同意します。<em class="chk">文面は確認中</em></span></label>
+<button class="btn br" type="submit">内容を確認する</button><p class="fmsg" aria-live="polite"></p></form>
+<form class="rv"><h3>警備スタッフに応募する</h3><p class="note">条件に合う方へ、面接のご案内をします。</p><p style="margin:0 0 6px"><a class="btn" style="background:#06c755;color:#fff;min-height:46px" href="#contact">LINEで応募・質問する</a> <em class="chk">公式アカウントは開設時に設定</em></p>
+<label for="a1">お名前</label><input id="a1" autocomplete="name">
+<label for="a2">お電話番号</label><input id="a2" type="tel" autocomplete="tel">
+<label for="a3">最寄り駅</label><input id="a3" placeholder="例）東鷲宮駅">
+<label for="a4">久喜駅までの通勤時間</label><select id="a4"><option>15分以内</option><option>30分以内</option><option>40分以内</option><option>40分より長い</option></select>
+<label for="a5">週に働ける日数</label><select id="a5"><option>週3日</option><option>週4日</option><option>週5日以上</option><option>週1〜2日</option></select>
+<label for="a6">どこで知りましたか</label><select id="a6"><option>求人サイト</option><option>インスタグラム</option><option>知り合いの紹介</option><option>ハローワーク</option><option>その他</option></select>
+<label style="display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13px;margin-top:20px"><input type="checkbox" required style="width:20px;height:20px;margin-top:2px"><span>入力いただいた個人情報は、ご依頼・ご応募へのご連絡のためだけに使い、ご本人の同意なく第三者に渡しません。内容に同意します。<em class="chk">文面は確認中</em></span></label>
+<button class="btn br" type="submit">内容を確認する</button><p class="fmsg" aria-live="polite"></p></form>
+</div></div></section>
+<section class="sec soft" id="privacy"><div class="wrap">
+<h2 class="h2" style="font-size:clamp(24px,3vw,32px)">個人情報の取り扱い</h2>
+<div class="pv">
+<p>サンユー綜合警備保障株式会社（以下「当社」）は、お問い合わせ・ご応募でお預かりする個人情報を、次のとおり大切に扱います。</p>
+<dl>
+<dt>使う目的</dt><dd>警備のご依頼への回答・お見積り、ご応募いただいた方との連絡と採用選考、入社の手続きのために使います。それ以外には使いません。</dd>
+<dt>第三者への提供</dt><dd>ご本人の同意がある場合と、法律で求められた場合を除き、外部に渡しません。</dd>
+<dt>管理</dt><dd>なくしたり、漏れたりしないよう、必要な人だけが扱い、不要になった情報は消去します。</dd>
+<dt>開示・訂正・削除</dt><dd>ご本人からのお申し出があれば、確認のうえ対応します。お電話（0480-24-3637）でご連絡ください。</dd>
+</dl>
+<p class="pvn"><em class="chk">文面は森社長と最終確認します</em></p>
+</div></div></section>
+</main>
+
+<style>
+footer{background:var(--night);color:#c9d2de;padding:70px 0 40px;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:40px}footer b{color:#fff;font:900 22px "Zen Kaku Gothic New",sans-serif}
+footer nav{display:grid;grid-template-columns:1fr 1fr;gap:6px}footer nav a{text-decoration:none;color:#fff}
+footer .cp{grid-column:1/-1;border-top:1px solid #ffffff22;padding-top:20px;font-size:12px;color:#8e9aab}
+@media(max-width:760px){footer .wrap{grid-template-columns:1fr}}
+</style>
+<footer><div class="wrap"><div><b>サンユー綜合警備保障株式会社</b><p>〒346-0003 埼玉県久喜市久喜中央4-1-36 ダイマルビルⅡ 3F<br>TEL 0480-24-3637</p></div>
+<nav><a href="#top">トップ</a><a href="#company">会社案内</a><a href="#work">業務案内</a><a href="#guide">はじめての方へ</a><a href="#recruit">採用情報</a><a href="#faq">よくある質問</a><a href="#contact">お問い合わせ</a></nav>
+<p class="cp">試作 2026年12月16日 v3｜動画・写真はAIで作ったイメージです。</p></div></footer>
+
+<script>
+{
+const pages=['top','company','work','guide','recruit','faq','contact'];
+const TITLES={top:'サンユー綜合警備保障｜久喜市の交通誘導警備',company:'会社案内｜サンユー綜合警備保障（久喜市）',work:'業務案内｜交通誘導・雑踏警備｜サンユー綜合警備保障',guide:'久喜市で交通誘導警備を始める方へ｜仕事と応募条件',recruit:'採用情報｜久喜駅徒歩4分の警備会社｜サンユー綜合警備保障',faq:'よくある質問｜サンユー綜合警備保障',contact:'お問い合わせ｜サンユー綜合警備保障'};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');const b=e.target.querySelector('[data-n]');if(b)count(b);io.unobserve(e.target)}}),{threshold:.15});
+const count=b=>{const n=+b.dataset.n,u=b.querySelector('small').outerHTML;let t0=null;const st=ts=>{t0??=ts;const p=Math.min(1,(ts-t0)/1200);b.innerHTML=Math.round(n*(1-Math.pow(1-p,3)))+u;if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)};
+const show=()=>{const h=location.hash.slice(1);const id=pages.includes(h)?h:'top';
+document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id==='p-'+id));document.title=TITLES[id]||document.title;
+document.querySelectorAll('#gnav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id));
+document.getElementById('drawer').classList.remove('on');window.scrollTo(0,0);
+const pg=document.getElementById('p-'+id);pg.querySelectorAll('.rv:not(.in)').forEach(el=>io.observe(el));
+document.querySelectorAll('video').forEach(v=>{if(pg.contains(v)){v.play().catch(()=>{})}else v.pause()});};
+const h1=document.getElementById('h1');let d=0;
+h1.querySelectorAll('.w').forEach(w=>{w.innerHTML=[...w.childNodes].map(n=>n.nodeType===3?[...n.textContent].map(c=>`<span class="c" style="animation-delay:${(d++)*55}ms">${c}</span>`).join(''):`<em>${[...n.textContent].map(c=>`<span class="c" style="animation-delay:${(d++)*55}ms">${c}</span>`).join('')}</em>`).join('')});
+window.addEventListener('hashchange',show);show();
+const hv=document.getElementById('hv'),hp=document.getElementById('hp');hp.onclick=()=>{if(hv.paused){hv.play();hp.textContent='❚❚';hp.ariaLabel='動画を一時停止'}else{hv.pause();hp.textContent='▶';hp.ariaLabel='動画を再生'}};
+document.getElementById('menu').onclick=()=>document.getElementById('drawer').classList.add('on');
+document.getElementById('dx').onclick=()=>document.getElementById('drawer').classList.remove('on');
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));['q1','q2'].forEach(q=>document.getElementById(q).hidden=q!==b.dataset.t)});
+document.querySelectorAll('form').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.querySelector('.fmsg').textContent='試作のため送信はされません。公開版ではここで受付完了の画面とメール通知が出ます。'}));
+}
+</script>
+<style id="sp-fix">
+.proto .ps{display:none}
+.reel .wide4{grid-column:2 / span 2}
+@media(max-width:860px){.reel{grid-template-columns:1fr}.reel .vid,.reel .vid:first-child,.reel .wide4{grid-column:auto;grid-row:auto;aspect-ratio:16/10}}
+@media(max-width:760px){
+.proto{font-size:11px;padding:5px 10px}.proto .pl{display:none}.proto .ps{display:inline}
+.hero .pz{top:16px;bottom:auto;left:auto;right:16px;width:38px;height:38px;font-size:11px}
+.hero .ai{top:22px;bottom:auto;right:64px;left:auto}
+.st p.big br{display:none}.st p.big{font-size:20px;line-height:1.8}
+.steps{display:grid;grid-template-columns:1fr 1fr}.steps div{min-width:0;padding:16px}.steps b{font-size:15px}
+}
+</style>
+<style id="theme-v4">
+/* 老舗の土台（墨紺・生成り・明朝）＋新しさの差し色（朱・数字の書体・動き） */
+:root{--ink:light-dark(#1a2230,#eef1f5);--bg:light-dark(#fbf9f4,#0e141c);--soft:light-dark(#f2ede3,#161e29);--line:light-dark(#e3dccd,#26313f);--sub:light-dark(#5a6270,#a3adbb);--red:#c4442d;--night:#141c2a;--gold:#a58a5c;--mincho:"Shippori Mincho B1","Noto Serif CJK JP","Yu Mincho",serif}
+h1,h2,h3,.st p.big,.why b,.tl b,.day li b,.steps b,footer b,.drawer a,.door h3{font-family:var(--mincho);font-weight:800;letter-spacing:.04em;line-height:1.4}
+.hero h1{line-height:1.3;letter-spacing:.05em}.hero h1 em{color:#ff8a72}
+.label{font-size:12.5px;letter-spacing:.14em;color:var(--red);margin-bottom:14px}
+.label::before{width:8px;height:8px;background:var(--red);border-radius:1px}
+.label .en{font:500 11px/1 "Zen Kaku Gothic New",sans-serif;letter-spacing:.2em;color:var(--gold);text-transform:uppercase;margin-left:4px}
+.h2{font-size:clamp(28px,4vw,46px)}.lead{font-size:16.5px;line-height:1.95}
+.sec{padding:120px 0}
+/* 見出しの下に細い罫 */
+.h2::after{content:"";display:block;width:44px;height:1px;background:var(--gold);margin-top:22px}
+/* ヘッダー：ロゴとメニューの大きさをそろえる */
+header .wrap{height:72px}.logo b{font-family:var(--mincho);font-weight:800;font-size:20px;letter-spacing:.06em}.logo small{letter-spacing:.08em}
+nav.g a{font-size:14.5px;letter-spacing:.06em}
+.tel{font-family:"Zen Kaku Gothic New",sans-serif;font-size:19px}
+/* 数字は新しさの書体 */
+.nums b,.flow div::before,.bigtel b,.meta b{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;letter-spacing:.01em}
+.nums b{color:var(--ink)}.nums b small{color:var(--red)}
+/* ヒーロー（パソコン） */
+.hero .meta{list-style:none;display:flex;gap:0;margin:34px 0 0;padding:0;border-top:1px solid #ffffff33;max-width:560px}
+.hero .meta li{flex:1;padding:14px 16px 0 0;font-size:12.5px;color:#d9e1ea;letter-spacing:.06em}.hero .meta b{display:block;font-size:24px;color:#fff;line-height:1.2;margin-bottom:2px}
+.tate{position:absolute;right:46px;top:120px;z-index:2;writing-mode:vertical-rl;font-family:var(--mincho);font-weight:600;font-size:17px;letter-spacing:.5em;color:#fff;opacity:.9;text-shadow:0 1px 10px rgba(0,0,0,.4)}
+.tate::before{content:"";display:inline-block;width:1px;height:56px;background:#fff;opacity:.6;margin-bottom:16px}
+.hero .scroll{display:none}
+/* 写真の上の文字はパソコンでも下に寄せ、顔から離す */
+.door::after{background:linear-gradient(180deg,transparent 45%,rgba(14,20,30,.9))}
+.door div{bottom:24px}
+/* 帯・ページの見出し */
+.phero::after{background:linear-gradient(180deg,rgba(14,20,30,0) 35%,rgba(14,20,30,.85))}
+.band .vid::after{background:linear-gradient(90deg,rgba(14,20,30,.92) 0%,rgba(14,20,30,.6) 45%,rgba(14,20,30,.05) 100%)}
+.btn{letter-spacing:.06em}
+.msg{border-radius:4px;border-top:3px solid var(--ink)}
+.why div{border-top:1px solid var(--ink)}.why b{font-size:21px}
+footer b{font-size:21px}
+
+/* ===== スマホ ===== */
+@media(max-width:760px){
+body{font-size:16px;line-height:1.9}
+.wrap{padding:0 20px}
+.sec{padding:72px 0}.sec.soft[style]{padding-top:72px!important}
+.label{font-size:12px;margin-bottom:10px}.label .en{display:none}
+.h2{font-size:26px;line-height:1.45}.h2::after{margin-top:16px}
+h2[style*="font-size:32px"],h2[style*="font-size:28px"]{font-size:24px!important}
+.lead{font-size:15.5px;margin-top:14px}
+/* ヘッダー：細く、ロゴを小さめに */
+header .wrap{height:58px;gap:8px}.logo svg{width:32px;height:32px}.logo b{font-size:16px;letter-spacing:.04em}
+.menu{width:44px;height:44px;padding:11px}
+.drawer{padding:84px 24px 40px}.drawer a{font-size:22px;line-height:2.2}
+/* ヒーロー：映像の下に文字を置き、顔に文字をかぶせない */
+.hero{display:block;height:auto;min-height:0;background:var(--night)}
+.hero .vid{position:relative;inset:auto;aspect-ratio:4/3}
+.hero .vid video{object-position:50% 40%}
+.hero .vid::after{background:linear-gradient(180deg,rgba(14,20,30,0) 70%,var(--night) 100%)}
+.hero .in{padding:6px 20px 44px}
+.hero h1{font-size:31px;line-height:1.38}
+.hero p{font-size:15px;line-height:1.9;margin:14px 0 22px}
+.hero .row{flex-direction:column;gap:10px}.hero .row .btn{width:100%;min-height:52px}
+.hero .meta{margin-top:26px}.hero .meta li{font-size:11px;padding-right:8px}.hero .meta b{font-size:19px}
+.tate{display:none}
+/* 私たちのこと */
+.st{gap:26px}.st p.big{font-size:19px;line-height:1.95;letter-spacing:.03em}
+/* 入口2つ：写真と文字を分ける */
+.doors{gap:16px}.door{aspect-ratio:auto;background:var(--night);border-radius:10px}
+.door img{position:relative;aspect-ratio:16/10;height:auto}
+.door::after{display:none}
+.door div{position:relative;left:auto;right:auto;bottom:auto;padding:18px 18px 20px}
+.door h3{font-size:22px;margin:4px 0 6px}.door p{font-size:13.5px}
+.door .go{width:44px;height:44px;font-size:18px;right:14px;top:14px}
+/* 現場の空気 */
+.reel{gap:12px}.reel figcaption{font-size:13px}
+/* 数字 */
+.nums div{padding:24px 14px}.nums b{font-size:34px}.nums span{font-size:12.5px;line-height:1.7;display:block;margin-top:6px}
+/* 採用の帯：映像の下に文字 */
+.band{display:block;min-height:0;margin-top:72px!important;background:var(--night)}
+.band .vid{position:relative;inset:auto;aspect-ratio:16/10}
+.band .vid::after{background:linear-gradient(180deg,rgba(14,20,30,0) 60%,var(--night))}
+.band .in{padding:8px 20px 48px}.band h2{font-size:27px;line-height:1.45}.band p{font-size:15px;margin:12px 0 22px}
+.band>.ai{top:12px;bottom:auto!important}
+/* 各ページの頭：写真の下に見出し */
+.phero,.phero[style]{display:block;height:auto!important;background:var(--night)}
+.phero .bg{position:relative;inset:auto;aspect-ratio:16/10}
+.phero::after{display:none}
+.phero .wrap{padding:18px 20px 30px}.phero h1{font-size:27px;line-height:1.45}.phero p{font-size:14px}
+.phero .ai{top:12px;bottom:auto;right:12px}
+/* 中身 */
+.svc{gap:18px;margin-bottom:56px}.svc h3{font-size:22px;line-height:1.5}.svc li{font-size:15px}
+.why{gap:22px}.why b{font-size:19px}.why p{font-size:14.5px}
+.flow{grid-template-columns:1fr;gap:10px}.flow div{padding:18px 18px 18px 64px}.flow div::before{position:absolute;left:18px;top:16px;font-size:30px;margin:0}
+.flow b{font-size:16.5px}
+.tl{padding-left:26px}.tl div::before{left:-35px}.tl b{font-size:18px}
+table.t th{width:6.5em;font-size:13px;padding:14px 8px 14px 0}table.t td{padding:14px 0;font-size:15px}
+.msg{padding:26px 22px}.msg p{font-size:15.5px}
+.day li{grid-template-columns:62px minmax(0,1fr);padding:12px 0}.day li b{font-size:18px}
+.mates figcaption{font-size:13px;left:12px;right:12px;bottom:12px}
+.steps b{font-size:14.5px}
+summary{font-size:15.5px;padding:18px 40px 18px 0}
+.bigtel{padding:24px 22px;border-radius:10px}.bigtel b{font-size:32px}
+form{padding:24px 18px;border-radius:10px}form h3{font-size:20px}
+footer{padding:56px 0 30px}footer b{font-size:18px}
+.dock a{font-size:11.5px}.dock a b{font-size:16px}
+}
+.reel figcaption,.mates figcaption{background:rgba(14,20,30,.62);padding:4px 10px;border-radius:3px;text-shadow:none;font-size:13px;letter-spacing:.04em}
+.mates figcaption{right:auto;left:10px;bottom:10px}
+@media(max-width:760px){.mates{grid-template-columns:1fr 1fr}.mates figcaption{font-size:11.5px;line-height:1.5}}
+nav.g a,.hcta .btn,.logo b,.logo small,.tel{white-space:nowrap}
+nav.g a{padding:10px 10px;letter-spacing:.03em}
+@media(max-width:1240px){.logo small{display:none}nav.g a{font-size:13.5px;padding:10px 8px}}
+@media(max-width:1100px){.hcta .tel{display:none}}
+@media(min-width:761px){.hero .vid::after{background:linear-gradient(90deg,rgba(14,20,30,.78) 0%,rgba(14,20,30,.45) 42%,rgba(14,20,30,.05) 70%),linear-gradient(180deg,transparent 60%,rgba(14,20,30,.6))}.hero h1{font-size:clamp(36px,4.8vw,68px)}}
+</style>
+<style id="jis-far">
+.jnum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:34px 0 26px}
+.jnum div{padding:24px 16px;border-left:1px solid var(--line)}.jnum div:first-child{border-left:0}
+.jnum b{display:block;font:900 clamp(30px,4vw,46px)/1 "Zen Kaku Gothic New",sans-serif}.jnum b small{font-size:.38em;color:var(--red);margin-left:4px}.jnum span{display:block;font-size:13px;color:var(--sub);margin:8px 0 6px}
+.jmix{display:flex;height:34px;border-radius:4px;overflow:hidden;font-size:12px;color:#fff;font-weight:700}
+.jmix span{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden}
+.m1{background:#1a2230}.m2{background:#3b4a63}.m3{background:#6a7a93}.m4{background:#a58a5c}.m5{background:#c4442d}
+.jmn{font-size:12.5px;color:var(--sub);margin:8px 0 0}
+.jf{display:flex;flex-wrap:wrap;gap:8px;margin:30px 0 16px}.jf button{min-height:44px;padding:0 18px;border-radius:22px;border:1.5px solid var(--ink);background:none;color:var(--ink);font:700 14px "Noto Sans JP",sans-serif;cursor:pointer}.jf button.on{background:var(--ink);color:var(--bg)}
+.jc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.jc article{background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--ink);border-radius:4px;padding:18px}
+.jc small{font-size:11.5px;color:var(--red);font-weight:700;letter-spacing:.1em}.jc h3{font-size:18px;margin:6px 0 10px}
+.jc dl{display:grid;grid-template-columns:3.5em 1fr;gap:4px 8px;margin:0 0 10px;font-size:13px}.jc dt{color:var(--sub)}.jc dd{margin:0}
+.jc p{font-size:13.5px;margin:0;color:var(--sub)}
+.farflow{list-style:none;padding:0;margin:34px 0 14px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:f}
+.farflow li{background:var(--soft);border-radius:6px;padding:22px 18px;counter-increment:f;position:relative}
+.farflow li::before{content:counter(f);font:900 34px/1 "Zen Kaku Gothic New",sans-serif;color:var(--red);display:block;margin-bottom:10px}
+.farflow b{display:block;font-family:var(--mincho);font-weight:800;font-size:18px;margin-bottom:6px}.farflow span{font-size:14px;color:var(--sub)}
+@media(max-width:860px){.jc{grid-template-columns:1fr 1fr}.farflow{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.jnum{grid-template-columns:1fr 1fr}.jnum div:nth-child(3){border-left:0}.jnum div{border-top:1px solid var(--line);padding:18px 12px}.jnum b{font-size:30px}
+.jmix{font-size:10.5px}.jc{grid-template-columns:1fr}.farflow{grid-template-columns:1fr}.farflow li{padding:16px 16px 16px 60px}.farflow li::before{position:absolute;left:16px;top:16px;font-size:28px}.farflow b{font-size:16.5px}}
+</style>
+<script>document.querySelectorAll('#jf button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#jf button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('#jc article').forEach(a=>a.hidden=!(b.dataset.k==='all'||a.dataset.k===b.dataset.k))});</script>
+<style id="guide-css">
+.gd-hero{padding-top:90px}.gd-hero h1{margin:0}
+.gd-toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}.gd-toc a{padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;font-size:14px;font-weight:700;color:var(--ink);background:#fff}
+.gd-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:30px}
+.gc{background:#fff;border:1px solid var(--line);border-top:3px solid var(--red);border-radius:10px;padding:22px}.gc b{display:block;font-size:19px;margin-bottom:8px}.gc p{margin:0;font-size:15px;color:var(--sub);line-height:1.85}
+.gd-more{margin-top:20px;font-size:15px}.gd-more a{color:var(--red);font-weight:700}
+.gd-t{margin-top:26px}.gd-t td{line-height:1.85}
+.gd-life{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:30px}
+.gl{background:var(--soft);border-radius:12px;padding:22px}.gl .gi{font-size:26px}.gl b{display:block;font-size:18px;margin:8px 0}.gl p{margin:0;font-size:15px;line-height:1.85;color:var(--sub)}
+.gd-faq details{border-bottom:1px solid var(--line);padding:6px 0}.gd-faq summary{cursor:pointer;font-weight:700;font-size:17px;padding:14px 28px 14px 0;list-style:none;position:relative}.gd-faq summary::after{content:"＋";position:absolute;right:0;color:var(--red)}.gd-faq details[open] summary::after{content:"－"}.gd-faq p{margin:0 0 14px;color:var(--sub);line-height:1.85}
+.gd-hw{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}.gd-ph{margin:0;border-radius:14px;overflow:hidden;aspect-ratio:4/3}.gd-ph img{width:100%;height:100%;object-fit:cover}
+@media(max-width:1560px){.hcta .tel{display:none}}
+@media(max-width:860px){.gd-t th{width:30%}.gd-hero{padding-top:60px}.gd-hw{grid-template-columns:1fr;gap:28px}}
+</style>
+<style id="guide-v2-css">
+.gd-sub{font-weight:700;color:var(--red);margin:34px 0 0;font-size:15px}
+.sc{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.sc figure{position:relative;margin:0;aspect-ratio:16/9;overflow:hidden}.sc figure img{width:100%;height:100%;object-fit:cover;transition:transform .8s}.sc:hover figure img{transform:scale(1.04)}
+.sc-tag{position:absolute;left:14px;top:14px;background:var(--ink);color:#fff;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px}
+.sc-b{padding:22px}.sc-b h3{font-size:20px;line-height:1.5;margin:0 0 12px}.sc-b p{margin:0;font-size:15px;line-height:1.85;color:var(--sub)}
+.sc-b dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 14px}.sc-b dt{font-size:13px;font-weight:700;color:var(--red);padding-top:3px;white-space:nowrap}.sc-b dd{margin:0;font-size:15px;line-height:1.8}
+.sc-big{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:16px}
+.sc-sm{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:20px}.sc-sm .sc-b h3{font-size:18px}
+@media(min-width:861px){#g4 .gd-life{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:860px){.sc-big,.sc-sm{grid-template-columns:1fr}.sc-b dl{grid-template-columns:1fr;gap:2px}.sc-b dd{margin-bottom:8px}}
+</style>
+<style id="nav-fix">
+.hcta .tel{display:none!important}
+nav.g{flex-shrink:1;min-width:0}nav.g a{flex-shrink:0}
+@media(max-width:1279px){nav.g{display:none!important}.menu{display:flex!important}}
+</style>
+<style id="i18n-css">
+.lsel{position:relative;margin-left:10px}.lbtn{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 12px;border:1.5px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font:700 13px system-ui,"Noto Sans JP",sans-serif;cursor:pointer;white-space:nowrap}
+.lmenu{position:absolute;right:0;top:46px;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 30px rgba(0,0,0,.15);padding:6px;min-width:170px;z-index:60}
+.lmenu button{display:block;width:100%;text-align:left;padding:11px 12px;border:0;background:none;font:600 15px system-ui,sans-serif;color:var(--ink);border-radius:6px;cursor:pointer}.lmenu button:hover,.lmenu button[aria-current=true]{background:var(--soft)}
+.lmenu button[lang=ur]{text-align:right}
+@media(max-width:1560px){.lbtn span{display:none}.lbtn{padding:0 10px}}
+.trc{max-width:760px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--red);border-radius:12px;padding:30px}
+.trc h2{font-size:clamp(24px,3.2vw,34px);line-height:1.35;margin:0 0 12px}.trc .ll{font-size:17px;color:var(--sub);margin:0 0 18px}
+.trc dt{font-weight:700;font-size:14px;color:var(--red);margin-top:16px}.trc dd{margin:4px 0 0;font-size:16px;line-height:1.8}
+.lcta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.lcta .btn{min-height:50px;white-space:nowrap}
+.trn{font-size:13px;color:var(--sub);margin:16px 0 0}
+.trc[dir=rtl]{text-align:right;font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",system-ui,sans-serif}.trc[dir=rtl] dd,.trc[dir=rtl] .ll{line-height:2.2}
+.reach{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:36px}
+.rc{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}.rc b{display:block;font-size:18px;margin:12px 0 8px;line-height:1.5}.rc p{margin:0;font-size:15px;color:var(--sub);line-height:1.8}
+.st{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--sub)}.st.on{background:var(--ink);border-color:var(--ink);color:#fff}
+@media(max-width:860px){.trc{padding:22px}.lcta{flex-direction:column}.lcta .btn{width:100%;justify-content:center}}
+</style>
+<script id="i18n-js">{const T={"ja": {"n": "日本語"}, "en": {"n": "English", "nav": ["Home", "Company", "Services", "Getting started", "Careers", "FAQ", "Contact"], "dock": ["Call", "Request", "Apply"], "h": "Work with us in Kuki, Saitama", "l": "Traffic guidance at road works and events. Colleagues from Pakistan and the Philippines already work with us.", "wt": "Who can apply", "w": "Permanent residents, long-term residents, spouses of Japanese nationals, and spouses of permanent residents (we check your residence card). Age 18 or over.", "jt": "Japanese", "j": "Training (20+ hours) and instructions on site are in Japanese. You need enough Japanese to understand radio and safety instructions and to warn people of danger. We check this at the interview.", "pt": "Daily pay and pay days", "pv": "Being confirmed", "c1": "Apply", "c2": "Call", "note": "The rest of this site is in Japanese."}, "ur": {"n": "اردو", "nav": ["ہوم", "کمپنی", "خدمات", "نئے افراد کے لیے", "ملازمتیں", "سوالات", "رابطہ"], "dock": ["کال", "درخواست", "اپلائی"], "h": "کوکی، سائیتاما میں ہمارے ساتھ کام کریں", "l": "سڑک کے تعمیراتی کاموں اور تقریبات میں ٹریفک کی رہنمائی کا کام۔ پاکستان اور فلپائن سے تعلق رکھنے والے ساتھی پہلے ہی ہمارے ساتھ کام کر رہے ہیں۔", "wt": "کون درخواست دے سکتا ہے", "w": "مستقل رہائشی، طویل مدتی رہائشی، جاپانی شہری کے شریکِ حیات، اور مستقل رہائشی کے شریکِ حیات (ہم رہائشی کارڈ دیکھیں گے)۔ عمر 18 سال یا اس سے زیادہ۔", "jt": "جاپانی زبان", "j": "تربیت (20 گھنٹے یا زیادہ) اور کام کی جگہ پر ہدایات جاپانی میں ہوتی ہیں۔ ریڈیو اور حفاظتی ہدایات سمجھنا اور خطرے سے آگاہ کرنا ضروری ہے۔ انٹرویو میں ہم یہ دیکھیں گے۔", "pt": "یومیہ اجرت اور ادائیگی کے دن", "pv": "تصدیق جاری ہے", "c1": "درخواست دیں", "c2": "کال کریں", "note": "اس ویب سائٹ کا باقی حصہ جاپانی میں ہے۔"}, "tl": {"n": "Tagalog", "nav": ["Home", "Kompanya", "Serbisyo", "Para sa baguhan", "Trabaho", "FAQ", "Kontak"], "dock": ["Tumawag", "Request", "Mag-apply"], "h": "Magtrabaho kasama namin sa Kuki, Saitama", "l": "Pag-gabay sa trapiko sa mga road works at event. May mga kasamahan na kaming taga-Pakistan at Pilipinas.", "wt": "Sino ang puwedeng mag-apply", "w": "Permanent resident, long-term resident, asawa ng Japanese, at asawa ng permanent resident (titingnan namin ang residence card). Edad 18 pataas.", "jt": "Wikang Hapon", "j": "Ang training (20 oras pataas) at mga utos sa site ay sa Japanese. Kailangan mong maintindihan ang radyo at mga safety instruction at makapagbabala sa panganib. Titingnan namin ito sa interview.", "pt": "Arawang sahod at araw ng sahod", "pv": "Kinukumpirma pa", "c1": "Mag-apply", "c2": "Tumawag", "note": "Ang ibang bahagi ng site na ito ay nasa Japanese."}, "pt": {"n": "Português", "nav": ["Início", "Empresa", "Serviços", "Para iniciantes", "Vagas", "Perguntas", "Contato"], "dock": ["Ligar", "Pedido", "Candidatar"], "h": "Trabalhe conosco em Kuki, Saitama", "l": "Orientação de trânsito em obras e eventos. Já temos colegas do Paquistão e das Filipinas.", "wt": "Quem pode se candidatar", "w": "Residentes permanentes, residentes de longo prazo (teijusha), cônjuges de japoneses e cônjuges de residentes permanentes (verificamos o cartão de residência). Maiores de 18 anos.", "jt": "Japonês", "j": "O treinamento (20 horas ou mais) e as instruções no local são em japonês. É preciso entender o rádio e as instruções de segurança e saber avisar sobre perigos. Verificamos isso na entrevista.", "pt": "Diária e datas de pagamento", "pv": "Em confirmação", "c1": "Candidatar", "c2": "Ligar", "note": "O restante do site está em japonês."}, "vi": {"n": "Tiếng Việt", "nav": ["Trang chủ", "Công ty", "Dịch vụ", "Dành cho người mới", "Tuyển dụng", "Hỏi đáp", "Liên hệ"], "dock": ["Gọi", "Yêu cầu", "Ứng tuyển"], "h": "Làm việc cùng chúng tôi tại Kuki, Saitama", "l": "Công việc hướng dẫn giao thông tại công trường và sự kiện. Chúng tôi đã có đồng nghiệp đến từ Pakistan và Philippines.", "wt": "Đối tượng ứng tuyển", "w": "Người vĩnh trú, người định cư (teijusha), vợ/chồng người Nhật, vợ/chồng người vĩnh trú (kiểm tra thẻ cư trú). Từ 18 tuổi trở lên.", "jt": "Tiếng Nhật", "j": "Khóa đào tạo (từ 20 giờ) và chỉ dẫn tại hiện trường bằng tiếng Nhật. Bạn cần hiểu bộ đàm, chỉ dẫn an toàn và cảnh báo được nguy hiểm. Chúng tôi kiểm tra khi phỏng vấn.", "pt": "Lương ngày và ngày trả lương", "pv": "Đang xác nhận", "c1": "Ứng tuyển", "c2": "Gọi điện", "note": "Các phần còn lại của trang web bằng tiếng Nhật."}};
+const navs=[...document.querySelectorAll('#gnav a'),...document.querySelectorAll('#drawer a')],dock=[...document.querySelectorAll('.dock a')];
+const ja={nav:navs.map(a=>a.textContent),dock:dock.map(a=>a.lastChild.textContent)};
+const tr=document.getElementById('tr'),trc=document.getElementById('trc'),cur=document.getElementById('lcur');
+const setL=k=>{const t=T[k]||T.ja;document.documentElement.lang=k;
+const nv=t.nav||null;navs.forEach((a,i)=>a.textContent=nv?nv[i%7]:ja.nav[i]);dock.forEach((a,i)=>a.lastChild.textContent=t.dock?t.dock[i]:ja.dock[i]);
+if(k==='ja'){tr.hidden=true}else{tr.hidden=false;trc.dir=k==='ur'?'rtl':'ltr';trc.lang=k;trc.querySelectorAll('[data-k]').forEach(e=>e.textContent=t[e.dataset.k])}
+cur.textContent=k==='ja'?'Language':t.n;document.querySelectorAll('#lmenu button').forEach(b=>b.setAttribute('aria-current',b.dataset.l===k));try{localStorage.setItem('sanyu-lang',k)}catch(e){}};
+const lb=document.getElementById('lbtn'),lm=document.getElementById('lmenu');
+lb.onclick=e=>{e.stopPropagation();lm.hidden=!lm.hidden;lb.setAttribute('aria-expanded',!lm.hidden)};
+document.addEventListener('click',()=>{lm.hidden=true;lb.setAttribute('aria-expanded','false')});
+lm.querySelectorAll('button').forEach(b=>b.onclick=()=>{const k=b.dataset.l;setL(k);lm.hidden=true;if(k!=='ja'&&location.hash!=='#recruit')location.hash='recruit'});
+let k0='ja';try{k0=localStorage.getItem('sanyu-lang')||'ja'}catch(e){}setL(T[k0]?k0:'ja');}
+</script>
+<style id="polish-css">
+.dlang{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}.dlang span{width:100%;font-size:12px;color:#9aa3b2;letter-spacing:.1em}.dlang button{min-height:42px;padding:0 14px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:transparent;color:inherit;font:600 14px system-ui,sans-serif;cursor:pointer}
+.pv{max-width:780px;margin-top:20px;font-size:15px;line-height:1.9}.pv dt{font-weight:700;margin-top:16px;color:var(--red)}.pv dd{margin:4px 0 0}.pvn{margin-top:18px}
+.chkbtn{position:fixed;left:12px;bottom:84px;z-index:70;font:700 12px "Noto Sans JP",sans-serif;background:#fff3c4;color:#6b4e00;border:1px dashed #c99a00;border-radius:999px;padding:8px 12px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+@media(min-width:981px){.chkbtn{bottom:20px}}
+body.hidechk .chk{display:none!important}
+</style>
+<button class="chkbtn" id="chkbtn" type="button" aria-pressed="false">「確認中」の印を隠す</button>
+<script id="polish-js">{const b=document.getElementById('chkbtn');b.onclick=()=>{const on=document.body.classList.toggle('hidechk');b.setAttribute('aria-pressed',on);b.textContent=on?'「確認中」の印を出す':'「確認中」の印を隠す'};
+document.querySelectorAll('.dlang button').forEach(x=>x.onclick=()=>{const t=document.querySelector('#lmenu button[data-l="'+x.dataset.l+'"]');if(t)t.click();document.getElementById('drawer').classList.remove('on')});}
+</script>
+</body>
+</html>
