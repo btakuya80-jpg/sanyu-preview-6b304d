@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-<meta name="robots" content="noindex,nofollow,noarchive">
+<head><meta name="robots" content="noindex,nofollow,noarchive">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>サンユー綜合警備保障 ホームページ試作</title>
@@ -22,6 +21,23 @@ img,video{display:block;max-width:100%}.w{display:inline-block}a{color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 <meta name="description" content="埼玉県久喜市（久喜駅徒歩4分）の交通誘導警備会社。はじめての方へ、警備員の仕事・応募条件（18歳以上・新任教育・日本語の目安）・資格・久喜の暮らしをご紹介します。">
+<style id="life-css">
+.lv-row{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:26px 0 8px}
+.lv{margin:0;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 6px 22px rgba(0,0,0,.07)}
+.lv img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.lv figcaption{padding:14px 16px 16px}.lv figcaption b{display:block;font-size:17px;margin-bottom:4px}.lv figcaption span{font-size:14px;line-height:1.7;color:var(--sub)}
+.lv-note{font-size:12.5px;color:var(--sub);margin:6px 0 26px}
+.dorm{margin-top:48px;padding:34px;border-radius:18px;background:linear-gradient(160deg,#fff7ec,#fff)}
+.dorm-h h3{font-size:clamp(24px,3.4vw,34px);margin:8px 0 10px;line-height:1.4}.dorm-h p{max-width:640px;line-height:1.9;margin:0 0 22px}
+.dorm-g{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:auto auto;gap:16px}
+.dm{margin:0;position:relative;border-radius:14px;overflow:hidden}.dm.big{grid-row:span 2}
+.dm img{width:100%;height:100%;min-height:200px;object-fit:cover;display:block}
+.dm figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 16px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+.dm figcaption b{display:block;font-size:18px;margin-bottom:3px}.dm figcaption span{font-size:14px;line-height:1.6}
+.dorm-l{list-style:none;padding:0;margin:22px 0 6px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.dorm-l li{background:#fff;border-radius:12px;padding:16px;font-size:14.5px;line-height:1.75}.dorm-l b{display:block;font-size:16px;margin-bottom:4px}
+@media(max-width:820px){.lv-row,.dorm-l{grid-template-columns:1fr}.dm figcaption{position:static;padding:14px 16px;background:#1d2433}.dorm{padding:22px 16px}.dorm-g{grid-template-columns:1fr}.dm.big{grid-row:auto}.dm img{aspect-ratio:16/10;height:auto}}
+</style>
 </head>
 <body>
 
@@ -357,14 +373,35 @@ table.t{width:100%;border-collapse:collapse}table.t th,table.t td{text-align:lef
 <section class="sec" id="g4"><div class="wrap">
 <h2 class="h2">久喜の暮らし</h2>
 <p class="lead">事務所は久喜駅から歩いて4分。2つの路線が使えて都心へ出やすく、駅のまわりで毎日の買い物が済む街です。</p>
+<div class="lv-row">
+<figure class="lv rv"><img src="media/life_station.webp" alt="夕方の駅前広場で買い物帰りの人が歩いている様子" loading="lazy"><figcaption><b>仕事帰りは駅前で</b><span>駅前のショッピングセンターで、夜9時まで食料品が買えます。</span></figcaption></figure>
+<figure class="lv rv"><img src="media/life_mall.webp" alt="大きなショッピングモールの中の様子" loading="lazy"><figcaption><b>休みの日は大きなモールへ</b><span>市内の「モラージュ菖蒲」には約240のお店、フードコート、映画館があります。</span></figcaption></figure>
+<figure class="lv rv"><img src="media/life_park.webp" alt="桜の咲く大きな池のまわりを人が走っている公園" loading="lazy"><figcaption><b>池のある公園で、のんびり</b><span>「久喜菖蒲公園」は大きな池のまわりを散歩でき、ボートやバーベキューも。久喜駅からタクシーで約15分です。</span></figcaption></figure>
+</div>
+<p class="lv-note">写真はイメージ（AI生成）です。施設の情報は埼玉県・各施設の案内から。</p>
 <div class="gd-life">
 <div class="gl rv"><span class="gi">🚃</span><b>電車で都心へ</b><p>久喜駅はJR宇都宮線と東武伊勢崎線の2路線。JRは東京駅・新宿駅方面へ乗り換えなしで行けます。上野駅から普通電車で約46分です（JRの時刻表の一例。ダイヤの変更で変わります）。</p></div>
 <div class="gl rv"><span class="gi">🗺️</span><b>近くの町から通う</b><p>同じJR宇都宮線なら、白岡駅から6分、栗橋駅から8分ほどで久喜駅に着きます（JRの時刻表の一例。ダイヤの変更で変わります）。<em class="chk">車で通えるか・駐車場は確認中</em></p></div>
-<div class="gl rv"><span class="gi">🛒</span><b>駅前で買い物</b><p>駅前のショッピングセンターに生鮮食品の売り場（夜9時まで）があり、駅の中にはドラッグストアも。仕事帰りに買い物を済ませられます。</p></div>
 <div class="gl rv"><span class="gi">🏠</span><b>家賃の目安</b><p>久喜駅のまわりは、ワンルームで約4.2万円、1LDKで約5.85万円が相場です（2024年9月時点の賃貸情報サイトの相場。時期や部屋で変わります）。</p></div>
-<div class="gl rv"><span class="gi">🛏️</span><b>住まい（寮）</b><p>寮の用意は、いま調整中です。使えるかどうか・費用・設備は、決まりしだいここに載せます。それまでは、お部屋探しのご相談にのります。<em class="chk">森社長に確認中</em></p></div>
+<div class="gl rv"><span class="gi">🛏️</span><b>住まい（寮）</b><p>寮の用意は、いま調整中です。決まるまでは、お部屋探しのご相談にのります。寮に住んだときの暮らしは、下の「仲間との暮らし」をご覧ください。<em class="chk">森社長に確認中</em></p></div>
 <div class="gl rv"><span class="gi">🌙</span><b>朝早い日・夜遅い日</b><p>駅から少し離れると、夜遅くまで開いているお店は多くありません。買い物は駅前で、帰り道に済ませるのがおすすめです。</p></div>
 <div class="gl rv"><span class="gi">🌏</span><b>外国出身の方の相談先</b><p>埼玉県の「外国人総合相談センター埼玉」（048-833-3296）で、英語・タガログ語・ポルトガル語・ベトナム語・やさしい日本語などの相談ができます（平日9時〜16時）。</p></div>
+</div>
+<div class="dorm">
+<div class="dorm-h"><div class="label" style="margin:0">仲間との暮らし<span class="en">Life with the team</span></div>
+<h3>ひとりで来ても、ひとりにしない。</h3>
+<p>寮ができたら、こんな暮らしを目指しています。地元を離れて来た方も、仕事のあとや休みの日に、気軽に声をかけ合える距離です。</p></div>
+<div class="dorm-g">
+<figure class="dm big rv"><img src="media/life_meal.webp" alt="年齢も出身もさまざまな仲間が鍋を囲んで笑っている様子" loading="lazy"><figcaption><b>みんなで、ごはん</b><span>月に一度くらい、鍋やカレーを囲むごはん会。新しく来た人の歓迎会も。</span></figcaption></figure>
+<figure class="dm rv"><img src="media/life_room.webp" alt="ベッドと机と小さな台所のある一人部屋" loading="lazy"><figcaption><b>お部屋はひとり1部屋</b><span>相部屋ではありません。自分の時間もしっかり取れます。</span></figcaption></figure>
+<figure class="dm rv"><img src="media/life_bbq.webp" alt="公園の池のそばで仲間がバーベキューをしている様子" loading="lazy"><figcaption><b>休みの日は、みんなで出かける</b><span>公園でバーベキュー、モールで買い物や映画。行きたい人だけ、気軽に。</span></figcaption></figure>
+</div>
+<ul class="dorm-l">
+<li><b>困ったら、すぐ近くに先輩</b>道や買い物、役所の手続きなど、来たばかりで分からないことを聞ける仲間がいます。</li>
+<li><b>通勤がらく</b>駅の近くに住めば、朝早い現場の日も集合場所まで迷わず行けます。</li>
+<li><b>参加は自由</b>ごはん会もおでかけも、出たい人だけ。ひとりで過ごしたい日はゆっくり休めます。</li>
+</ul>
+<p class="lv-note">写真はイメージ（AI生成）です。<em class="chk">寮の有無・場所・費用、ごはん会などは森社長と確認中。決まるまで公開しません</em></p>
 </div>
 <p class="gd-more" style="font-size:13px;color:var(--sub)">病院・役所までの道のりは、現地で確かめてから載せます。<em class="chk">確認中</em></p>
 </div></section>
@@ -372,8 +409,8 @@ table.t{width:100%;border-collapse:collapse}table.t th,table.t td{text-align:lef
 <section class="sec soft" id="g5"><div class="wrap">
 <h2 class="h2">応募から入社まで</h2>
 <ol class="farflow">
-<li><b>LINEかお電話で応募</b><span>履歴書は後からで大丈夫です。</span></li>
-<li><b>面接</b><span>事務所かスマホで。仕事の中身と条件をご説明します。</span></li>
+<li><b>お電話か応募フォームで</b><span>履歴書は後からで大丈夫です。</span></li>
+<li><b>面接</b><span>事務所か、Google Meet（スマホのビデオ通話）で。仕事の中身と条件をご説明します。</span></li>
 <li><b>書類の確認</b><span>法律で決められた書類と、外国籍の方は在留カードを確認します。</span></li>
 <li><b>研修（新任教育）</b><span>20時間以上。先輩が現場の動きから教えます。</span></li>
 <li><b>初めての現場</b><span>はじめは先輩と同じ現場に入ります。</span></li>
@@ -418,13 +455,13 @@ table.t{width:100%;border-collapse:collapse}table.t th,table.t td{text-align:lef
 <div class="label">働く仲間</div><h2 class="h2" style="margin-bottom:34px">年齢も経歴も、いろいろな仲間がいます。</h2>
 <div class="mates">
 <figure class="ph rv" style="margin:0"><img src="media/senior.webp" alt="" loading="lazy"><figcaption>お昼は現場で、交代で休憩</figcaption></figure>
-<figure class="ph rv" style="margin:0"><img src="media/young.webp" alt="" loading="lazy"><figcaption>未経験からのスタートも</figcaption></figure>
+<figure class="ph rv" style="margin:0"><img src="media/intl_pk.webp" alt="" loading="lazy"><figcaption>はじめての現場も、先輩がそばに</figcaption></figure>
 <figure class="ph rv" style="margin:0"><img src="media/team.webp" alt="" loading="lazy"><figcaption>現場ごとにチームで動きます</figcaption></figure>
 </div>
 <div class="mates" style="margin-top:16px">
-<figure class="ph rv" style="margin:0"><img src="media/intl_pk.webp" alt="" loading="lazy"><figcaption>パキスタン出身の仲間</figcaption></figure>
-<figure class="ph rv" style="margin:0"><img src="media/intl_ph.webp" alt="" loading="lazy"><figcaption>フィリピン出身の仲間</figcaption></figure>
-<figure class="ph rv" style="margin:0"><img src="media/intl_tm.webp" alt="" loading="lazy"><figcaption>国も年齢も、いろいろ</figcaption></figure>
+<figure class="ph rv" style="margin:0"><img src="media/young.webp" alt="" loading="lazy"><figcaption>未経験からのスタートも</figcaption></figure>
+<figure class="ph rv" style="margin:0"><img src="media/intl_tm.webp" alt="" loading="lazy"><figcaption>休憩中は、みんなで情報交換</figcaption></figure>
+<figure class="ph rv" style="margin:0"><img src="media/intl_ph.webp" alt="" loading="lazy"><figcaption>女性も活躍しています</figcaption></figure>
 </div>
 <p style="font-size:13px;color:var(--sub);margin-top:12px">写真はイメージ（AI生成）です。公開前に実際の仲間の写真（掲載の同意をいただいた方のみ）に差し替えます。</p>
 </div></section>
@@ -433,7 +470,6 @@ table.t{width:100%;border-collapse:collapse}table.t th,table.t td{text-align:lef
 <h2 class="h2">地域と一緒に、仲間を増やす。</h2>
 <p class="lead">求人を出して待つだけでなく、仕事を探している方の近くへ、私たちから出向いていきます。</p>
 <div class="reach">
-<div class="rc rv"><span class="st on">実施中</span><b>6つの言葉で読める求人</b><p>日本語・英語・ウルドゥー語・タガログ語・ポルトガル語・ベトナム語。右上の「Language」から切り替えられます。</p></div>
 <div class="rc rv"><span class="st">はじめます</span><b>仕事探しの相談窓口との連携</b><p>公共の就職窓口や、市の暮らしの相談窓口と連絡を取り、働きたい方をご紹介いただけるようにします。</p></div>
 <div class="rc rv"><span class="st">はじめます</span><b>外国出身の方の相談窓口・交流の場へのご案内</b><p>外国出身の方が集まる相談窓口や交流の場に、いろいろな言葉の求人をお届けします。</p></div>
 <div class="rc rv"><span class="st">はじめます</span><b>地域の日本語教室・国際交流への協力</b><p>地域で暮らす外国出身の方との交流の場に参加し、仕事のことも気軽に聞いていただける関係をつくります。</p></div>
@@ -445,8 +481,8 @@ table.t{width:100%;border-collapse:collapse}table.t th,table.t td{text-align:lef
 <div class="label">遠くにお住まいの方へ<span class="en">From afar</span></div><h2 class="h2">来る前に決まる。<br>来てから困らない。</h2>
 <p class="lead">今の住まいが久喜から遠い方も、久喜駅まで通える場所に住んでいただければ応募できます。面接はスマホででき、住まいの相談にものります。 <em class="chk">この段は、住まいと交通費の決まりが確定してから公開します</em></p>
 <ol class="farflow">
-<li><b>LINEかお電話で応募</b><span>最寄り駅と、引っ越しの予定を教えてください。</span></li>
-<li><b>スマホで面接</b><span>来ていただく前に、採用かどうかが決まります。</span></li>
+<li><b>お電話か応募フォームで</b><span>最寄り駅と、引っ越しの予定を教えてください。</span></li>
+<li><b>Google Meetで面接</b><span>来ていただく前に、採用かどうかが決まります。</span></li>
 <li><b>住まいの相談</b><span>家賃の手助け、または会社が借りたお部屋（1人1室）をご案内します。<em class="chk">内容は森社長に確認中</em></span></li>
 <li><b>初出勤</b><span>久喜に来る日の交通費は、初回のお給料でお支払いします。<em class="chk">上限・条件は確認中</em></span></li>
 </ol>
@@ -523,7 +559,7 @@ form button{margin-top:22px;width:100%}.fmsg{margin-top:12px;font-size:14px;colo
 <label for="r6">必要な人数（わかれば）</label><input id="r6" inputmode="numeric">
 <label style="display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13px;margin-top:20px"><input type="checkbox" required style="width:20px;height:20px;margin-top:2px"><span>入力いただいた個人情報は、ご依頼・ご応募へのご連絡のためだけに使い、ご本人の同意なく第三者に渡しません。内容に同意します。<em class="chk">文面は確認中</em></span></label>
 <button class="btn br" type="submit">内容を確認する</button><p class="fmsg" aria-live="polite"></p></form>
-<form class="rv"><h3>警備スタッフに応募する</h3><p class="note">条件に合う方へ、面接のご案内をします。</p><p style="margin:0 0 6px"><a class="btn" style="background:#06c755;color:#fff;min-height:46px" href="#contact">LINEで応募・質問する</a> <em class="chk">公式アカウントは開設時に設定</em></p>
+<form class="rv"><h3>警備スタッフに応募する</h3><p class="note">条件に合う方へ、面接のご案内をします。</p>
 <label for="a1">お名前</label><input id="a1" autocomplete="name">
 <label for="a2">お電話番号</label><input id="a2" type="tel" autocomplete="tel">
 <label for="a3">最寄り駅</label><input id="a3" placeholder="例）東鷲宮駅">
