@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta name="robots" content="noindex,nofollow,noarchive">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
 <title>サンユー綜合警備保障 ホームページ試作</title>
 <meta name="claude:search" content="埼玉県久喜市の警備会社のホームページ試作です。トップ・会社案内・業務案内・採用・よくある質問・お問い合わせの6ページを上のメニューで切り替えて見られます。現場の動画と写真が主役で、白地に墨色の文字と誘導灯の赤を使った見た目です。動画と写真はイメージです。">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -57,8 +57,8 @@ img[src$="young.webp"],img[src$="senior.webp"],img[src$="intl_pk.webp"],img[src$
 img[src$="team.webp"],img[src$="intl_tm.webp"],img[src$="guide.webp"],img[src$="scene_event.webp"],img[src$="scene_parking.webp"],img[src$="festival.webp"],img[src$="life_meal.webp"],img[src$="life_bbq.webp"]{object-position:50% 30%}
 @media(max-width:820px){.hero video{object-position:62% 40%!important}}
 </style>
-<link rel="icon" href="media/favicon.png" type="image/png">
-<style id="logo-css">.fl{display:flex;align-items:center;gap:12px}.fl img{width:40px;height:40px;border-radius:8px}.rinen .label:before{content:"";display:inline-block;width:28px;height:28px;margin-right:10px;vertical-align:-9px;background:url(media/logo_emblem_clear.png) center/contain no-repeat}</style>
+<link rel="icon" href="media/tab_eagle.png" type="image/png">
+<style id="logo-css">.fl{display:flex;align-items:center;gap:12px}.fl img{width:40px;height:40px;border-radius:8px}.rinen .label:before{content:"";display:inline-block;width:28px;height:28px;margin-right:10px;vertical-align:-9px;background:url(media/logo_eagle.png) center/contain no-repeat}</style>
 <style id="hdr-fix">
 @media(min-width:981px){header .wrap{gap:10px}.logo{flex-shrink:0}.logo b{font-size:17px!important;letter-spacing:.02em!important}nav.g{flex-shrink:0}nav.g a{font-size:13.5px!important;padding:10px 7px!important;letter-spacing:.02em!important}nav.g a::after{left:7px;right:7px}.hcta .btn{padding-left:14px;padding-right:14px}}
 @media(min-width:981px) and (max-width:1180px){.logo small{display:none!important}.logo b{font-size:15px!important}nav.g a{font-size:12.5px!important;padding:10px 5px!important}}
@@ -66,6 +66,7 @@ img[src$="team.webp"],img[src$="intl_tm.webp"],img[src$="guide.webp"],img[src$="
 @media(min-width:1500px){.hcta{margin-left:10px}.lsel .lbtn span{display:none}header .wrap{max-width:1240px}}
 #p-contact .phero .bg video,#p-contact .phero .bg img{object-position:50% 30%!important}
 </style>
+<style id="logo-eagle">header .logo img.emb,.fl img[src*="logo_eagle"]{background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;object-fit:contain!important;padding:0!important}</style>
 </head>
 <body>
 
@@ -97,7 +98,7 @@ nav.g a:hover::after,nav.g a.on::after{transform:scaleX(1)}
 </style>
 <div class="proto"><span class="pl">ご提案用の試作（未公開）｜動画・写真はAIで作ったイメージです。公開前に実際の現場の映像・写真に差し替えます。フォームは送信されません。</span><span class="ps">試作（未公開）・映像はAIのイメージです</span></div>
 <header><div class="wrap">
-<a class="logo" href="#top"><img class="emb" src="media/logo_mark.png" alt="サンユー綜合警備保障のロゴ" width="44" height="44"><span><b>サンユー綜合警備保障株式会社</b><small>交通誘導警備・雑踏警備｜埼玉県久喜市</small></span></a>
+<a class="logo" href="#top"><img class="emb" src="media/logo_eagle.png" alt="サンユー綜合警備保障のロゴ" width="44" height="44"><span><b>サンユー綜合警備保障株式会社</b><small>交通誘導警備・雑踏警備｜埼玉県久喜市</small></span></a>
 <nav class="g" id="gnav"><a href="#top">トップ</a><a href="#company">会社案内</a><a href="#work">業務案内</a><a href="#guide">はじめての方へ</a><a href="#recruit">採用情報</a><a href="#faq">よくある質問</a><a href="#contact">お問い合わせ</a></nav>
 <div class="hcta"><a class="tel" href="tel:0480243637">0480-24-3637<small>お電話でのご依頼・ご応募</small></a><a class="btn br" href="#contact">ご依頼・ご相談</a></div>
 <div class="lsel"><button class="lbtn" id="lbtn" type="button" aria-haspopup="true" aria-expanded="false" title="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span id="lcur">Language</span></button><div class="lmenu" id="lmenu" hidden><button type="button" data-l="ja" lang="ja">日本語</button><button type="button" data-l="en" lang="en">English</button><button type="button" data-l="ur" lang="ur">اردو</button><button type="button" data-l="tl" lang="tl">Tagalog</button><button type="button" data-l="pt" lang="pt">Português</button><button type="button" data-l="vi" lang="vi">Tiếng Việt</button></div></div><button class="menu" id="menu" aria-label="メニューを開く"><span></span><span></span><span></span></button>
@@ -162,8 +163,8 @@ nav.g a:hover::after,nav.g a.on::after{transform:scaleX(1)}
 .band .vid{position:absolute;inset:0}.band .vid::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,12,18,.88),rgba(8,12,18,.2))}
 .band .in{position:relative;z-index:2}.band h2{font-size:clamp(32px,5vw,58px)}.band p{max-width:28em;color:#e3e9f1;margin:18px 0 28px}
 </style>
-<section class="hero">
-<div class="vid"><video id="hv" autoplay muted loop playsinline poster="media/v_hero_thanks.jpg"><source src="media/v_hero_thanks.mp4" type="video/mp4"></video></div>
+<section class="hero" data-tn="1">
+<div class="vid"><video id="hv" autoplay muted loop playsinline poster="media/m29183031_1.jpg" data-mn="1"><source src="media/m29183031_1.mp4" type="video/mp4"></video></div>
 <div class="wrap in">
 <div class="label" style="color:#ffb3a6">埼玉県久喜市の警備会社</div>
 <h1 id="h1"><span class="w">安心を日常に。</span><br><span class="w">信頼をその先に。</span></h1>
@@ -176,7 +177,7 @@ nav.g a:hover::after,nav.g a.on::after{transform:scaleX(1)}
 <button id="hp" class="pz" aria-label="動画を一時停止">❚❚</button>
 <div class="scroll">SCROLL</div>
 </section>
-<section class="sec rinen"><div class="wrap">
+<section class="sec rinen" data-tn="2"><div class="wrap">
 <div class="label">私たちが目指す未来</div>
 <h2 class="h2">選ばれる理由を、これからも。</h2>
 <div class="rn3">
@@ -188,8 +189,8 @@ nav.g a:hover::after,nav.g a.on::after{transform:scaleX(1)}
 </div></section>
 <div class="road"></div>
 
-<section class="sec"><div class="wrap st">
-<div class="ph rv"><img src="media/p_team4.webp" alt="打ち合わせをする警備員（イメージ）" loading="lazy"><span class="ai">写真はイメージ（AI生成）</span></div>
+<section class="sec" data-tn="3"><div class="wrap st">
+<div class="ph rv"><img src="media/m29183032_2.webp" alt="打ち合わせをする警備員（イメージ）" loading="lazy" data-mn="2"><span class="ai">写真はイメージ（AI生成）</span></div>
 <div class="rv"><div class="label">私たちのこと<span class="en">Our Story</span></div>
 <h2 class="h2" style="margin-bottom:6px">目配り、気配り、心配り。</h2>
 <p class="big" style="font-size:clamp(17px,1.75vw,22px)">周囲の状況を的確に把握する目配り。<br>その場に応じた丁寧な対応を行う気配り。<br>相手の立場に立って行動する心配り。<br>私たちは、この三つを警備の基本として大切にしています。</p>
@@ -198,35 +199,35 @@ nav.g a:hover::after,nav.g a.on::after{transform:scaleX(1)}
 <p style="margin-top:26px"><a class="btn bo" href="#company">会社案内を見る<i style="background:var(--soft)">→</i></a></p></div>
 </div></section>
 
-<section class="sec soft" style="padding-top:90px"><div class="wrap">
+<section class="sec soft" style="padding-top:90px" data-tn="4"><div class="wrap">
 <div class="label">サービス・採用情報</div><h2 class="h2" style="margin-bottom:36px">警備をご依頼の方、仕事をお探しの方へ。</h2>
 <div class="doors">
-<a class="door rv" href="#work"><img src="media/p_door6.webp" alt="交通誘導をする警備員（イメージ）" loading="lazy"><span class="go">→</span><div><small>企業・事業者の皆様へ</small><h3>警備のご依頼</h3><p>交通誘導警備・雑踏警備。日にち・場所・人数を伺い、配置をご提案します。</p></div></a>
-<a class="door rv" href="#recruit"><img src="media/p_young.webp" alt="笑顔の警備員（イメージ）" loading="lazy"><span class="go">→</span><div><small>警備の仕事に興味をお持ちの方へ</small><h3>採用情報</h3><p>未経験から。研修を受けて、先輩と同じ現場からスタートします。</p></div></a>
+<a class="door rv" href="#work"><img src="media/m29183104_3.webp" alt="交通誘導をする警備員（イメージ）" loading="lazy" data-mn="3"><span class="go">→</span><div><small>企業・事業者の皆様へ</small><h3>警備のご依頼</h3><p>交通誘導警備・雑踏警備。日にち・場所・人数を伺い、配置をご提案します。</p></div></a>
+<a class="door rv" href="#recruit"><img src="media/m29183032_4.webp" alt="笑顔の警備員（イメージ）" loading="lazy" data-mn="4"><span class="go">→</span><div><small>警備の仕事に興味をお持ちの方へ</small><h3>採用情報</h3><p>未経験から。研修を受けて、先輩と同じ現場からスタートします。</p></div></a>
 </div>
 </div></section>
 
-<section class="sec"><div class="wrap">
+<section class="sec" data-tn="5"><div class="wrap">
 <div class="label">私たちの仕事</div><h2 class="h2">一人ひとりの力が、<br>社会の安心につながる。</h2>
 <p class="lead">責任感と誠意を持って、一つひとつの業務に取り組み、お客様と地域社会の安全を支えています。</p>
 <p style="font-size:13px;color:var(--sub);margin:8px 0 36px">※画像・映像はイメージです。</p>
 <div class="reel">
-<figure class="vid rv" style="margin:0"><figcaption>知識と技術の継承</figcaption><video autoplay muted loop playsinline poster="media/v_teach.jpg"><source src="media/v_teach.mp4" type="video/mp4"></video><span class="ai">イメージ映像</span></figure>
-<figure class="vid rv" style="margin:0"><figcaption>個々の力を、組織の力へ</figcaption><video autoplay muted loop playsinline poster="media/v_day5.jpg"><source src="media/v_day5.mp4" type="video/mp4"></video></figure>
-<figure class="vid rv" style="margin:0"><figcaption>地域社会との信頼関係</figcaption><video autoplay muted loop playsinline poster="media/v_tea.jpg"><source src="media/v_tea.mp4" type="video/mp4"></video></figure>
-<figure class="vid rv wide4" style="margin:0"><figcaption>夜間の交通誘導警備</figcaption><video autoplay muted loop playsinline poster="media/v_night7.jpg"><source src="media/v_night7.mp4" type="video/mp4"></video></figure>
+<figure class="vid rv" style="margin:0"><figcaption>知識と技術の継承</figcaption><video autoplay muted loop playsinline poster="media/m29183033_5.jpg" data-mn="5"><source src="media/m29183033_5.mp4" type="video/mp4"></video><span class="ai">イメージ映像</span></figure>
+<figure class="vid rv" style="margin:0"><figcaption>個々の力を、組織の力へ</figcaption><video autoplay muted loop playsinline poster="media/m29183034_6.jpg" data-mn="6"><source src="media/m29183034_6.mp4" type="video/mp4"></video></figure>
+<figure class="vid rv" style="margin:0"><figcaption>地域社会との信頼関係</figcaption><video autoplay muted loop playsinline poster="media/m29183035_7.jpg" data-mn="7"><source src="media/m29183035_7.mp4" type="video/mp4"></video></figure>
+<figure class="vid rv wide4" style="margin:0"><figcaption>夜間の交通誘導警備</figcaption><video autoplay muted loop playsinline poster="media/m29183053_8.jpg" data-mn="8"><source src="media/m29183053_8.mp4" type="video/mp4"></video></figure>
 </div>
 </div></section>
 
-<section><div class="wrap"><div class="nums">
+<section data-tn="6"><div class="wrap"><div class="nums">
 <div class="rv"><em class="nl">アクセス</em><b data-n="5">5<small>分</small></b><span>久喜駅西口より徒歩</span></div>
 <div class="rv"><em class="nl">人材育成</em><b data-n="20">20<small>時間</small></b><span>新任教育（原則）</span></div>
 <div class="rv"><em class="nl">事業内容</em><b>2号<small>警備</small></b><span>交通誘導警備・雑踏警備</span></div>
 <div class="rv"><em class="nl">対応エリア</em><b style="font-size:clamp(28px,3.6vw,44px)">埼玉県全域</b><span>久喜市を中心に埼玉県全域<br>※県外にも対応</span></div>
 </div></div></section>
 
-<section class="band" style="margin-top:110px">
-<div class="vid"><video autoplay muted loop playsinline poster="media/v_band3.jpg"><source src="media/v_band3.mp4" type="video/mp4"></video></div>
+<section class="band" style="margin-top:110px" data-tn="7">
+<div class="vid"><video autoplay muted loop playsinline poster="media/m29183037_9.jpg" data-mn="9"><source src="media/m29183037_9.mp4" type="video/mp4"></video></div>
 <div class="wrap in rv"><div class="label" style="color:#ffb3a6">採用情報</div><h2>あなたの力が、<br>誰かの安心になる。</h2><p>社会の安全を支える警備の仕事。経験の有無を問わず、一人ひとりの個性や強みを活かし、あなたの新たな挑戦と成長を応援します。</p><a class="btn br" href="#recruit">採用情報を見る<i>→</i></a></div>
 <span class="ai" style="right:22px;left:auto;bottom:22px">イメージ映像（AI生成）</span>
 </section>
@@ -250,8 +251,8 @@ table.t{width:100%;border-collapse:collapse}table.t th,table.t td{text-align:lef
 .msg{background:var(--soft);border-radius:18px;padding:44px}.msg p{font-size:17px}.msg .sig{text-align:right;font-weight:700;margin-top:24px}
 </style>
 <main class="page" id="p-company">
-<section class="phero"><div class="bg"><img src="media/p_company_hero.webp" alt="現場の計画を確かめる警備員（イメージ）" style="object-position:70% 40%"></div><div class="wrap"><div class="label" style="color:#ffb3a6">会社案内</div><h1>一つひとつの仕事に、<br>責任と誠意を。</h1></div><span class="ai">写真はイメージ（AI生成）</span></section>
-<section class="sec"><div class="wrap two">
+<section class="phero" data-tn="8"><div class="bg"><img src="media/m29183054_10.webp" alt="現場の計画を確かめる警備員（イメージ）" style="object-position:70% 40%" data-mn="10"></div><div class="wrap"><div class="label" style="color:#ffb3a6">会社案内</div><h1>一つひとつの仕事に、<br>責任と誠意を。</h1></div><span class="ai">写真はイメージ（AI生成）</span></section>
+<section class="sec" data-tn="9"><div class="wrap two">
 <div class="msg rv"><div class="label">代表挨拶</div><h2 style="font-size:28px;margin-bottom:18px">変化を恐れず、次の時代の警備会社へ。</h2>
 <p>時代が変われば、企業も変わらなければなりません。</p>
 <p>これまでの経験と実績を大切にしながらも、既存の常識や慣習にとらわれず、新しい可能性に挑戦し続けることが、企業の成長につながると考えています。</p>
@@ -265,7 +266,7 @@ table.t{width:100%;border-collapse:collapse}table.t th,table.t td{text-align:lef
 <div><b>2020年（令和2年）8月</b><p>久喜駅西口から徒歩5分の、久喜中央4-1-36 ダイマルビルⅡ 3階に事務所を移す</p></div>
 </div></div>
 </div></section>
-<section class="sec soft"><div class="wrap two" style="align-items:start">
+<section class="sec soft" data-tn="10"><div class="wrap two" style="align-items:start">
 <div class="rv"><div class="label">会社概要</div><table class="t">
 <tr><th>会社名</th><td>サンユー綜合警備保障株式会社</td></tr>
 <tr><th>代表者</th><td>代表取締役　森 健司</td></tr>
@@ -309,18 +310,18 @@ table.t{width:100%;border-collapse:collapse}table.t th,table.t td{text-align:lef
 .area span.c{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 </style>
 <main class="page" id="p-work">
-<section class="phero"><div class="bg"><img src="media/p_work_hero2.webp" alt="通行する方に会釈して案内する警備員（イメージ）" style="object-position:80% 40%"></div><div class="wrap"><div class="label" style="color:#ffb3a6">業務案内</div><h1>安全を第一に、<br>現場を支える力に。</h1><p>警備業法 第2条第1項 第2号業務</p></div><span class="ai">写真はイメージ（AI生成）</span></section>
-<section class="sec"><div class="wrap">
-<div class="svc"><div class="ph rv"><img src="media/p_work_traffic3.webp" alt="仮設の歩行者通路へご案内する警備員（イメージ）" loading="lazy"><span class="ai">イメージ</span></div><div class="rv"><div class="label">交通誘導警備</div><h3>人と車の安全を、<br>的確な誘導で。</h3><p>各種工事現場や商業施設の駐車場および出入口において、車両・歩行者・自転車などの誘導を行います。片側交互通行、通行止め、工事車両の出入誘導など、現場の状況に応じた適切な合図と声かけにより、事故の未然防止に努めます。</p><ul><li>土木工事（道路・橋梁など）</li><li>ライフライン工事（上下水道・都市ガス・電気など）</li><li>建築工事・解体工事・足場工事（マンション・ビルなど）</li><li>商業施設・各種駐車場（スーパーマーケット・ドラッグストア・飲食店・衣料品店など）</li></ul></div></div>
-<div class="svc"><div class="ph rv"><img src="media/p_festival.webp" alt="" loading="lazy"><span class="ai">イメージ</span></div><div class="rv"><div class="label">雑踏警備</div><h3>人が集う場所に、<br>安心できる環境を。</h3><p>花火大会や地域行事、各種イベントなどにおいて、来場者の誘導や混雑状況に応じた対応を行い、事故の未然防止と円滑な会場運営に努めます。</p><ul><li>花火大会・祭礼・地域行事</li><li>スポーツ大会・学校行事</li><li>店舗の開店・各種催事</li></ul></div></div>
+<section class="phero" data-tn="11"><div class="bg"><img src="media/m29183038_11.webp" alt="通行する方に会釈して案内する警備員（イメージ）" style="object-position:80% 40%" data-mn="11"></div><div class="wrap"><div class="label" style="color:#ffb3a6">業務案内</div><h1>安全を第一に、<br>現場を支える力に。</h1><p>警備業法 第2条第1項 第2号業務</p></div><span class="ai">写真はイメージ（AI生成）</span></section>
+<section class="sec" data-tn="12"><div class="wrap">
+<div class="svc"><div class="ph rv"><img src="media/m29183038_12.webp" alt="仮設の歩行者通路へご案内する警備員（イメージ）" loading="lazy" data-mn="12"><span class="ai">イメージ</span></div><div class="rv"><div class="label">交通誘導警備</div><h3>人と車の安全を、<br>的確な誘導で。</h3><p>各種工事現場や商業施設の駐車場および出入口において、車両・歩行者・自転車などの誘導を行います。片側交互通行、通行止め、工事車両の出入誘導など、現場の状況に応じた適切な合図と声かけにより、事故の未然防止に努めます。</p><ul><li>土木工事（道路・橋梁など）</li><li>ライフライン工事（上下水道・都市ガス・電気など）</li><li>建築工事・解体工事・足場工事（マンション・ビルなど）</li><li>商業施設・各種駐車場（スーパーマーケット・ドラッグストア・飲食店・衣料品店など）</li></ul></div></div>
+<div class="svc"><div class="ph rv"><img src="media/m29183038_13.webp" alt="" loading="lazy" data-mn="13"><span class="ai">イメージ</span></div><div class="rv"><div class="label">雑踏警備</div><h3>人が集う場所に、<br>安心できる環境を。</h3><p>花火大会や地域行事、各種イベントなどにおいて、来場者の誘導や混雑状況に応じた対応を行い、事故の未然防止と円滑な会場運営に努めます。</p><ul><li>花火大会・祭礼・地域行事</li><li>スポーツ大会・学校行事</li><li>店舗の開店・各種催事</li></ul></div></div>
 </div></section>
-<section class="sec"><div class="wrap">
+<section class="sec" data-tn="13"><div class="wrap">
 <div class="label">安心してお任せいただくために</div><h2 class="h2" style="margin-bottom:34px">信頼に応える警備体制。</h2>
 <div class="why why2">
 <div class="rv"><b>検定資格者の配置</b><p>検定資格者の配置が必要な現場にも対応いたします。</p></div>
 <div class="rv"><b>各種保険への加入</b><p>業務災害保険・賠償責任保険に加入し、万一の事態に備えています。</p></div>
 </div></div></section>
-<section class="sec soft"><div class="wrap">
+<section class="sec soft" data-tn="14"><div class="wrap">
 <div class="label">ご依頼の流れ</div><h2 class="h2" style="margin-bottom:34px">ご依頼の流れ</h2>
 <div class="flow2">
 <div class="rv"><span>01</span><b>ご相談・お問い合わせ</b><p>警備内容・実施場所・配置人数・日程などをお聞かせください。</p></div>
@@ -352,29 +353,29 @@ table.t{width:100%;border-collapse:collapse}table.t th,table.t td{text-align:lef
 .steps b{display:block;font:900 18px/1.4 "Zen Kaku Gothic New",sans-serif}.steps small{color:var(--red);font-weight:700}
 </style>
 <main class="page" id="p-guide">
-<section class="sec gd-hero"><div class="wrap gd-hw"><div>
+<section class="sec gd-hero" data-tn="15"><div class="wrap gd-hw"><div>
 <div class="label">はじめての方へ<span class="en">Getting started</span></div>
 <h1 class="h2">これまでの経験も、<br>これからの挑戦も。</h1>
 <p class="lead">警備の仕事に興味をお持ちの方へ。経験の有無にかかわらず、仕事内容や応募条件、資格、入社までの流れなどを分かりやすくご案内いたします。</p>
 <nav class="gd-toc" aria-label="このページの目次"><a href="#guide" data-jump="g1">仕事内容</a><a href="#guide" data-jump="g2">応募条件</a><a href="#guide" data-jump="g3">資格について</a><a href="#guide" data-jump="g5">応募から入社まで</a><a href="#faq">よくある質問</a></nav>
-</div><figure class="ph gd-ph"><img src="media/p_guide_hero3.webp" alt="休憩中に笑顔で話す警備員（イメージ）"><figcaption>写真はイメージです</figcaption></figure></div></section>
+</div><figure class="ph gd-ph"><img src="media/m29183038_14.webp" alt="休憩中に笑顔で話す警備員（イメージ）" data-mn="14"><figcaption>写真はイメージです</figcaption></figure></div></section>
 
-<section class="sec soft" id="g1"><div class="wrap">
+<section class="sec soft" id="g1" data-tn="16"><div class="wrap">
 <h2 class="h2">警備員の仕事内容</h2>
 <p class="lead">工事現場や商業施設、イベント会場などにおいて、車両や歩行者の誘導を行い、事故の未然防止に努める仕事です。</p>
 <p class="gd-sub">■ 主な業務内容</p>
 <div class="wk6">
-<article class="rv"><figure><img src="media/p_day4.webp" alt="片側交互通行の誘導（イメージ）" loading="lazy"></figure><b>片側交互通行</b><p>道路工事などで通行できる車線が限られる際に、両方向の車両を交互に誘導します。</p></article>
-<article class="rv"><figure><img src="media/p_tsukodome6.webp" alt="通行止めの案内（イメージ）" loading="lazy"></figure><b>通行止め</b><p>通行規制の案内や迂回路の説明を行います。</p></article>
-<article class="rv"><figure><img src="media/p_shutsunyu6.webp" alt="工事車両の出入誘導（イメージ）" loading="lazy"></figure><b>工事車両の出入誘導</b><p>周囲の安全を確認し、工事車両の出入りを誘導します。</p></article>
-<article class="rv"><figure><img src="media/p_parking6.webp" alt="駐車場での誘導（イメージ）" loading="lazy"></figure><b>駐車場警備</b><p>商業施設などの駐車場において、車両や歩行者の誘導を行います。</p></article>
-<article class="rv"><figure><img src="media/p_festival.webp" alt="イベント会場での誘導（イメージ）" loading="lazy"></figure><b>雑踏警備</b><p>花火大会や各種イベントで、来場者の誘導や混雑による事故の防止に努めます。</p></article>
-<article class="rv"><figure><img src="media/p_night8.webp" alt="夜間の道路工事での誘導（イメージ）" loading="lazy"></figure><b>夜間警備</b><p>夜間に行われる道路工事などにおいて、車両や歩行者の誘導を行います。</p></article>
+<article class="rv"><figure><img src="media/m29183038_15.webp" alt="片側交互通行の誘導（イメージ）" loading="lazy" data-mn="15"></figure><b>片側交互通行</b><p>道路工事などで通行できる車線が限られる際に、両方向の車両を交互に誘導します。</p></article>
+<article class="rv"><figure><img src="media/m29183038_16.webp" alt="通行止めの案内（イメージ）" loading="lazy" data-mn="16"></figure><b>通行止め</b><p>通行規制の案内や迂回路の説明を行います。</p></article>
+<article class="rv"><figure><img src="media/m29183054_17.webp" alt="工事車両の出入誘導（イメージ）" loading="lazy" data-mn="17"></figure><b>工事車両の出入誘導</b><p>周囲の安全を確認し、工事車両の出入りを誘導します。</p></article>
+<article class="rv"><figure><img src="media/m29183039_18.webp" alt="駐車場での誘導（イメージ）" loading="lazy" data-mn="18"></figure><b>駐車場警備</b><p>商業施設などの駐車場において、車両や歩行者の誘導を行います。</p></article>
+<article class="rv"><figure><img src="media/m29183039_19.webp" alt="イベント会場での誘導（イメージ）" loading="lazy" data-mn="19"></figure><b>雑踏警備</b><p>花火大会や各種イベントで、来場者の誘導や混雑による事故の防止に努めます。</p></article>
+<article class="rv"><figure><img src="media/m29183054_20.webp" alt="夜間の道路工事での誘導（イメージ）" loading="lazy" data-mn="20"></figure><b>夜間警備</b><p>夜間に行われる道路工事などにおいて、車両や歩行者の誘導を行います。</p></article>
 </div>
 <p class="gd-more" style="font-size:13px;color:var(--sub)">写真はイメージです。</p>
 </div></section>
 
-<section class="sec" id="g2"><div class="wrap">
+<section class="sec" id="g2" data-tn="17"><div class="wrap">
 <h2 class="h2">応募条件</h2>
 <table class="t gd-t">
 <tr><th>年齢</th><td>18歳以上（警備業法による）</td></tr>
@@ -386,7 +387,7 @@ table.t{width:100%;border-collapse:collapse}table.t th,table.t td{text-align:lef
 </table>
 </div></section>
 
-<section class="sec soft" id="g3"><div class="wrap">
+<section class="sec soft" id="g3" data-tn="18"><div class="wrap">
 <h2 class="h2">資格について</h2>
 <p class="lead">資格をお持ちでない方もご応募いただけます。交通誘導警備業務や雑踏警備業務には、1級・2級の国家資格があり、資格を取得することで活躍の幅を広げることができます。</p>
 <div class="gd-cards">
@@ -396,7 +397,7 @@ table.t{width:100%;border-collapse:collapse}table.t th,table.t td{text-align:lef
 </div>
 </div></section>
 
-<section class="sec" id="g5"><div class="wrap">
+<section class="sec" id="g5" data-tn="19"><div class="wrap">
 <h2 class="h2">応募から勤務開始まで</h2>
 <ol class="st5">
 <li class="rv"><span>01</span><b>ご応募</b><p>お電話または応募フォームよりご応募ください。</p></li>
@@ -412,23 +413,23 @@ table.t{width:100%;border-collapse:collapse}table.t th,table.t td{text-align:lef
 </main>
 
 <main class="page" id="p-recruit">
-<section class="phero" style="height:clamp(420px,70vh,680px)"><div class="bg"><img src="media/p_rec_hero.webp" alt="休憩中に笑顔で話す女性の警備員（イメージ）" style="object-position:85% 35%"></div><div class="wrap"><div class="label" style="color:#ffb3a6">採用情報｜交通誘導警備スタッフ</div><h1><span class="w">経験を活かす。</span><br><span class="w">新たな可能性を広げる。</span></h1><p>経験者・有資格者はもちろん、未経験の方も歓迎いたします。<br>国籍を問わず、警備の仕事に意欲のある方のご応募をお待ちしております。</p></div><span class="ai">写真はイメージ（AI生成）</span></section>
-<section class="sec" id="tr" hidden><div class="wrap"><div class="trc" id="trc">
+<section class="phero" style="height:clamp(420px,70vh,680px)" data-tn="20"><div class="bg"><img src="media/m29183039_21.webp" alt="休憩中に笑顔で話す女性の警備員（イメージ）" style="object-position:85% 35%" data-mn="21"></div><div class="wrap"><div class="label" style="color:#ffb3a6">採用情報｜交通誘導警備スタッフ</div><h1><span class="w">経験を活かす。</span><br><span class="w">新たな可能性を広げる。</span></h1><p>経験者・有資格者はもちろん、未経験の方も歓迎いたします。<br>国籍を問わず、警備の仕事に意欲のある方のご応募をお待ちしております。</p></div><span class="ai">写真はイメージ（AI生成）</span></section>
+<section class="sec" id="tr" hidden data-tn="21"><div class="wrap"><div class="trc" id="trc">
 <h2 data-k="h"></h2><p class="ll" data-k="l"></p>
 <dl><dt data-k="wt"></dt><dd data-k="w"></dd><dt data-k="jt"></dt><dd data-k="j"></dd><dt data-k="pt"></dt><dd data-k="pv"></dd></dl>
 <div class="lcta"><a class="btn br" href="#contact" data-k="c1"></a><a class="btn bo" href="tel:0480243637"><span data-k="c2"></span>&nbsp;0480-24-3637</a></div>
 <p class="trn"><span data-k="note"></span>（翻訳は公開前に確認します）</p>
 </div></div></section>
-<section class="sec"><div class="wrap">
+<section class="sec" data-tn="22"><div class="wrap">
 <div class="label">働く環境</div><h2 class="h2" style="margin-bottom:40px">働く環境を大切に。</h2>
 <div class="why"><div class="rv"><b>教育・研修制度</b><p>警備業務に必要な知識や技能を基礎から学び、経験や習熟度に応じた指導を行います。</p></div><div class="rv"><b>資格取得支援制度</b><p>働きながら資格取得を目指す方を支援し、さらなるスキルアップを応援します。</p></div><div class="rv"><b>柔軟な勤務体制</b><p>ご希望の勤務日数を考慮し、現場の状況に応じて勤務シフトを調整いたします。</p></div></div>
 </div></section>
-<section class="sec soft"><div class="wrap" style="max-width:980px">
+<section class="sec soft" data-tn="23"><div class="wrap" style="max-width:980px">
 <div class="rv"><div class="label">募集要項</div><table class="t yk"><tr><th>募集職種</th><td>交通誘導警備員・雑踏警備員</td></tr><tr><th>仕事内容</th><td>各種工事現場、商業施設の駐車場、イベント会場等における警備業務</td></tr><tr><th>業務の変更の範囲</th><td>変更なし</td></tr><tr><th>雇用形態</th><td>アルバイト・パート（正社員登用制度あり）</td></tr><tr><th>雇用期間</th><td>期間の定めなし</td></tr><tr><th>試用期間</th><td>なし</td></tr><tr><th>給与（日勤）</th><td>日給9,600円～9,900円</td></tr><tr><th>給与（夜勤）</th><td>日給11,400円～11,700円</td></tr><tr><th>日給保証制度</th><td>現場の状況により勤務が早く終了した場合でも、1日分の給与を全額支給いたします。</td></tr><tr><th>給与支払</th><td>月払い・半月払い・週払いに対応</td></tr><tr><th>給与前払い制度</th><td>勤務済みの給与の手取り額の範囲内で前払い可能</td></tr><tr><th>昇給</th><td>あり</td></tr><tr><th>勤務地</th><td>久喜市を中心に埼玉県全域及び近隣地域</td></tr><tr><th>就業場所の変更の範囲</th><td>当社が指定する警備現場</td></tr><tr><th>通勤・集合方法</th><td>現場への直行直帰、または会社指定の集合場所から現場へ移動</td></tr><tr><th>勤務時間（日勤）</th><td>8:00～17:00／8:30～17:30／9:00～18:00</td></tr><tr><th>勤務時間（夜勤）</th><td>20:00～翌5:00</td></tr><tr><th>実働・休憩時間</th><td>実働8時間・休憩60分</td></tr><tr><th>時間外労働</th><td>現場の状況により発生する場合あり（残業手当別途支給）</td></tr><tr><th>休日・休暇</th><td>日曜日・祝日、年末年始休暇、夏季休暇（現場・勤務シフトによる）。商業施設等では日曜日・祝日の勤務もあります。</td></tr><tr><th>勤務日数</th><td>ご希望の勤務日数を考慮し、現場の状況に応じて調整いたします。電話でのシフト調整も可能です。</td></tr><tr><th>加入保険</th><td>労災保険加入。雇用保険・健康保険・厚生年金保険は法定の加入要件に応じて加入</td></tr><tr><th>交通費</th><td>支給あり（当社規定による）</td></tr><tr><th>制服・装備品</th><td>貸与</td></tr><tr><th>社用車</th><td>あり</td></tr><tr><th>教育・研修</th><td>法定の新任教育3日間（20時間）あり・研修手当支給</td></tr><tr><th>資格取得支援制度</th><td>合格時に受検費用を全額会社負担</td></tr><tr><th>紹介制度</th><td>紹介料支払い制度あり</td></tr><tr><th>正社員登用制度</th><td>資格取得・実務経験・適性等を総合的に考慮し、積極的に正社員への登用を行っています。</td></tr><tr><th>受動喫煙防止措置</th><td>原則として現場内禁煙。各現場の喫煙ルールに従います。</td></tr><tr><th>応募資格</th><td>18歳以上（警備業法による）、経験不問</td></tr><tr><th>その他</th><td>検定資格者優遇、車・バイク通勤できる方歓迎。自家用車・普通自動車運転免許がなくても応募可能。</td></tr></table>
 <h3 style="font-size:22px;margin:40px 0 10px">主な勤務地</h3>
 <p style="margin:0">久喜市・さいたま市・幸手市・加須市・羽生市・行田市・杉戸町・白岡市・宮代町・上尾市・鴻巣市・桶川市・北本市・伊奈町・蓮田市・越谷市・春日部市、その他</p></div>
 </div></section>
-<section class="sec"><div class="wrap" style="max-width:980px">
+<section class="sec" data-tn="24"><div class="wrap" style="max-width:980px">
 <div class="rv"><div class="label">応募から勤務開始まで</div><h2 class="h2" style="margin-bottom:30px">応募から勤務開始まで</h2>
 <ol class="stv">
 <li><span>STEP<b>1</b></span><div><b>ご応募</b><p>お電話または応募フォームからご応募ください。</p></div></li>
@@ -449,8 +450,8 @@ summary::-webkit-details-marker{display:none}summary::after{content:"+";position
 details[open] summary::after{transform:rotate(45deg)}details p{margin:0 0 22px;color:var(--sub)}
 </style>
 <main class="page" id="p-faq">
-<section class="phero" style="height:clamp(280px,40vh,400px)"><div class="bg"><img src="media/p_faq2.webp" alt="質問に答える警備員（イメージ）"></div><div class="wrap"><div class="label" style="color:#ffb3a6">よくある質問</div><h1>よくいただくご質問</h1></div><span class="ai">写真はイメージ（AI生成）</span></section>
-<section class="sec"><div class="wrap" style="max-width:860px">
+<section class="phero" style="height:clamp(280px,40vh,400px)" data-tn="25"><div class="bg"><img src="media/m29183039_22.webp" alt="質問に答える警備員（イメージ）" data-mn="22"></div><div class="wrap"><div class="label" style="color:#ffb3a6">よくある質問</div><h1>よくいただくご質問</h1></div><span class="ai">写真はイメージ（AI生成）</span></section>
+<section class="sec" data-tn="26"><div class="wrap" style="max-width:860px">
 <div class="tabs"><button class="on" data-t="q1">ご依頼の方</button><button data-t="q2">働きたい方</button></div>
 <div id="q1"><details><summary>Q. 初めて警備を依頼するのですが、何から相談すればよいですか？</summary><p>現場の所在地、作業内容、ご予定の日程などをお聞かせください。現場の状況に応じた警備員の配置をご提案いたします。</p></details><details><summary>Q. どのような現場に対応していますか？</summary><p>各種工事現場、商業施設の駐車場、イベント会場など、交通誘導警備・雑踏警備を必要とするさまざまな現場に対応しております。</p></details><details><summary>Q. 急に警備員が必要になった場合でも対応できますか？</summary><p>前日のご依頼も承っております。当日のご依頼についても、警備員の手配が可能な場合は対応いたします。</p></details><details><summary>Q. 小規模な工事や短期間の依頼も可能ですか？</summary><p>はい。警備員1名・1日から承っております。現場の規模や期間を問わず、お気軽にご相談ください。</p></details><details><summary>Q. 見積りだけでもお願いできますか？</summary><p>もちろんです。お見積りは無料ですので、ご検討段階でもお気軽にお問い合わせください。</p></details><details><summary>Q. 資格者の配置が必要な現場にも対応できますか？</summary><p>はい。資格者の配置状況に応じて対応いたします。資格者が必要な場合は、ご依頼時にお申し付けください。</p></details><details><summary>Q. 埼玉県外でも依頼できますか？</summary><p>埼玉県全域を中心に、県外での警備業務にも対応しております。遠方の現場についてもご相談ください。</p></details><details><summary>Q. 工事の日程や必要な人数が決まっていなくても相談できますか？</summary><p>はい。計画段階からでもご相談いただけます。工事内容や現場の状況をお伺いし、適切な警備体制をご提案いたします。</p></details></div>
 <div id="q2" hidden><details><summary>Q. 警備の仕事は初めてですが、大丈夫ですか？</summary><p>もちろんです。入社後の新任教育を通じて、警備業務に必要な知識や技能を基礎から学ぶことができます。</p></details><details><summary>Q. 年齢に不安がありますが、応募できますか？</summary><p>警備業法に基づき、18歳以上の方が対象となります。年齢や経験だけでなく、一人ひとりの意欲を大切にしています。</p></details><details><summary>Q. 外国籍でも応募できますか？</summary><p>はい。警備業務への就労が認められている方はご応募いただけます。資格外活動許可を受けた留学生の方も対象です。</p></details><details><summary>Q. 日本語に自信がなくても大丈夫ですか？</summary><p>日常会話や業務上の指示を理解できることが目安となります。日本語でのコミュニケーション能力については、面接時に確認いたします。</p></details><details><summary>Q. 勤務日数や勤務地の相談はできますか？</summary><p>ご希望の働き方や勤務条件について、面接時にお気軽にご相談ください。</p></details><details><summary>Q. 研修期間中も給与は支給されますか？</summary><p>はい。法定教育を含む業務上必要な研修についても、給与を支給いたします。</p></details><details><summary>Q. 働きながら資格を取得することはできますか？</summary><p>はい。資格取得支援制度を設けており、合格時には受検費用を全額会社が負担いたします。</p></details><details><summary>Q. 応募する前に相談することはできますか？</summary><p>もちろんです。仕事内容や勤務条件など、ご不明な点がございましたら、お気軽にお問い合わせください。</p></details></div>
@@ -470,8 +471,8 @@ form button{margin-top:22px;width:100%}.fmsg{margin-top:12px;font-size:14px;colo
 .bigtel b{font:900 clamp(32px,5vw,52px)/1 "Zen Kaku Gothic New",sans-serif;letter-spacing:.02em}
 </style>
 <main class="page" id="p-contact">
-<section class="phero" style="height:clamp(280px,40vh,400px)"><div class="bg"><video autoplay muted loop playsinline poster="media/v_tea.jpg" style="object-position:50% 22%"><source src="media/v_tea.mp4" type="video/mp4"></video></div><div class="wrap"><div class="label" style="color:#ffb3a6">お問い合わせ</div><h1>お問い合わせ</h1></div><span class="ai">イメージ映像（AI生成）</span></section>
-<section class="sec soft"><div class="wrap">
+<section class="phero" style="height:clamp(280px,40vh,400px)" data-tn="27"><div class="bg"><video autoplay muted loop playsinline poster="media/m29183039_23.jpg" style="object-position:50% 22%" data-mn="23"><source src="media/m29183039_23.mp4" type="video/mp4"></video></div><div class="wrap"><div class="label" style="color:#ffb3a6">お問い合わせ</div><h1>お問い合わせ</h1></div><span class="ai">イメージ映像（AI生成）</span></section>
+<section class="sec soft" data-tn="28"><div class="wrap">
 <div class="bigtel rv"><span>お電話でのお問い合わせ</span><b>0480-24-3637</b><span style="color:#cfd8e3;font-size:14px">土日祝日も対応しております。<br>お電話に出られない場合は、折り返しご連絡いたします。</span></div>
 <div class="forms">
 <form class="rv cf" data-kind="依頼"><h3>警備のご依頼・お見積り</h3><p class="note"><span class="req">必須</span> は入力が必要な項目です。</p>
@@ -501,8 +502,8 @@ form button{margin-top:22px;width:100%}.fmsg{margin-top:12px;font-size:14px;colo
 </main>
 
 <main class="page" id="p-privacy">
-<section class="phero" style="height:clamp(220px,30vh,300px)"><div class="bg" style="background:var(--night)"></div><div class="wrap"><div class="label" style="color:#ffb3a6">PRIVACY POLICY</div><h1>プライバシーポリシー</h1></div></section>
-<section class="sec"><div class="wrap pvp"><p>サンユー綜合警備保障株式会社（以下「当社」といいます。）は、個人情報の適切な保護及び管理を重要な社会的責務と認識し、以下の方針に基づき、個人情報の適正な取り扱い及び保護に努めてまいります。</p>
+<section class="phero" style="height:clamp(220px,30vh,300px)" data-tn="29"><div class="bg" style="background:var(--night)"></div><div class="wrap"><div class="label" style="color:#ffb3a6">PRIVACY POLICY</div><h1>プライバシーポリシー</h1></div></section>
+<section class="sec" data-tn="30"><div class="wrap pvp"><p>サンユー綜合警備保障株式会社（以下「当社」といいます。）は、個人情報の適切な保護及び管理を重要な社会的責務と認識し、以下の方針に基づき、個人情報の適正な取り扱い及び保護に努めてまいります。</p>
 <h2>第1条 法令等の遵守</h2>
 <p>当社は、個人情報の保護に関する法律、警備業法、その他の関係法令及び個人情報保護委員会が定めるガイドライン等を遵守いたします。</p>
 <h2>第2条 個人情報の取得</h2>
@@ -626,9 +627,9 @@ footer nav{display:grid;grid-template-columns:1fr 1fr;gap:6px}footer nav a{text-
 footer .cp{grid-column:1/-1;border-top:1px solid #ffffff22;padding-top:20px;font-size:12px;color:#8e9aab}
 @media(max-width:760px){footer .wrap{grid-template-columns:1fr}}
 </style>
-<footer><div class="wrap"><div><b class="fl"><img src="media/logo_mark.png" alt="" width="40" height="40">サンユー綜合警備保障株式会社</b><p>〒346-0003 埼玉県久喜市久喜中央4-1-36 ダイマルビルⅡ 3F<br>TEL 0480-24-3637</p></div>
+<footer><div class="wrap"><div><b class="fl"><img src="media/logo_eagle.png" alt="" width="40" height="40">サンユー綜合警備保障株式会社</b><p>〒346-0003 埼玉県久喜市久喜中央4-1-36 ダイマルビルⅡ 3F<br>TEL 0480-24-3637</p></div>
 <nav><a href="#top">トップ</a><a href="#company">会社案内</a><a href="#work">業務案内</a><a href="#guide">はじめての方へ</a><a href="#recruit">採用情報</a><a href="#faq">よくある質問</a><a href="#contact">お問い合わせ</a><a href="#privacy">プライバシーポリシー</a></nav>
-<p class="cp">試作 2026年12月28日 v4（森社長の修正を反映）｜動画・写真はAIで作ったイメージです。</p></div></footer>
+<p class="cp">試作 2026年12月29日 v5（森社長との打ち合わせの修正を反映）｜動画・写真はAIで作ったイメージです。</p></div></footer>
 
 <script>
 {
